@@ -32,7 +32,7 @@
     "paragraphs": [
       "Travellers compare options quickly and book with whoever responds first with a clear, attractive quote. Travel businesses that still juggle enquiries in WhatsApp, quotes in documents and bookings in spreadsheets lose leads every season.",
       "We build travel and tourism software that speeds up the whole journey: SEO-friendly tour and package websites, travel CRMs that track every enquiry, itinerary and quotation builders that create beautiful proposals in minutes, cab and taxi booking apps, hotel and homestay booking systems, and integrations with flight, hotel and activity APIs.",
-      "We have built travel websites and CRMs that are live today. See our <work>travel case studies</work>, explore <wd>web design services</wd> or <contact>tell us about your travel business</contact>."
+      "We have built travel websites and CRMs that are live today. See our <work>travel case studies</work>, explore <wd>web design services</wd> and our <cloudapp>cloud application development</cloudapp> services for booking platforms that handle peak season, or <contact>tell us about your travel business</contact>."
     ],
     "highlightsTitle": "What travel software delivers",
     "highlights": [
@@ -403,6 +403,10 @@
       {
         "label": "All industries",
         "href": "/industries"
+      },
+      {
+        "label": "Cloud application development",
+        "href": "/cloud-application-development"
       }
     ]
   },

@@ -19,9 +19,9 @@ const LOGO_ID = `${SITE_URL}/#logo`;
 const AVAILABLE_LANGUAGES = ["English"];
 
 const TARGET_SERVICE_AREAS = [
-  { "@type": "Country", name: "United States" },
-  { "@type": "Country", name: "United Kingdom" },
-  { "@type": "Country", name: "India" },
+  { "@type": "Country", name: "United States", identifier: "US" },
+  { "@type": "Country", name: "United Kingdom", identifier: "GB" },
+  { "@type": "Country", name: "India", identifier: "IN" },
 ];
 
 export function OrganizationWebSiteJsonLd({ locale }: { locale: Locale }) {
@@ -103,6 +103,13 @@ export function OrganizationWebSiteJsonLd({ locale }: { locale: Locale }) {
 
 type Crumb = { name: string; path: string };
 
+/** "/real-estate-software-development" → "Real Estate Software Development". */
+function crumbNameFromPath(path: string): string {
+  const segment = path.split("/").filter(Boolean).pop();
+  if (!segment) return SITE_NAME;
+  return segment.replace(/[-_]+/g, " ").replace(/\b\w/g, (c) => c.toUpperCase());
+}
+
 /** BreadcrumbList for inner pages; `items` excludes Home, which is always first. */
 export function BreadcrumbJsonLd({
   locale,
@@ -113,13 +120,22 @@ export function BreadcrumbJsonLd({
   homeLabel: string;
   items: Crumb[];
 }) {
-  const crumbs: Crumb[] = [{ name: homeLabel, path: "" }, ...items];
+  // Every crumb needs a visible name; fall back to a readable label from the URL.
+  const crumbs: Crumb[] = [{ name: homeLabel, path: "" }, ...items].map((crumb) => ({
+    ...crumb,
+    name: crumb.name?.trim() || crumbNameFromPath(crumb.path),
+  }));
+  const pageUrl = localePath(locale, crumbs[crumbs.length - 1].path);
 
+  // The list itself carries a `name` too: without one, Google's Rich Results Test lists
+  // the breadcrumb trail as "Unnamed item".
   return (
     <JsonLd
       data={{
         "@context": "https://schema.org",
         "@type": "BreadcrumbList",
+        "@id": `${pageUrl}#breadcrumb`,
+        name: crumbs.map((crumb) => crumb.name).join(" › "),
         itemListElement: crumbs.map((crumb, index) => ({
           "@type": "ListItem",
           position: index + 1,
@@ -180,7 +196,7 @@ export function ServicePageJsonLd({
     description,
     serviceType: serviceType || title,
     url,
-    provider: { "@id": ORGANIZATION_ID },
+    provider: { "@type": "Organization", "@id": ORGANIZATION_ID, name: SITE_NAME, url: SITE_URL },
     areaServed: TARGET_SERVICE_AREAS,
     termsOfService: `${SITE_URL}/terms-of-service`,
   };

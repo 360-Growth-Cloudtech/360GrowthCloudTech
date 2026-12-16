@@ -482,7 +482,8 @@
     "badge": "Software Development Services",
     "title": "Custom Software Development Services, Handled End-to-End",
     "subtitle": "Ten services, one accountable team. Pick a single capability, from web and mobile apps to cloud, AI and QA, or hand us the whole build.",
-    "cta": "Schedule a Free Consultation Today ➔"
+    "cta": "Schedule a Free Consultation Today ➔",
+    "cloudLink": "Building on AWS, Azure or Google Cloud? Explore our <cloudapp>cloud application development services</cloudapp>."
   },
   "roiBanner": {
     "heading": "95% Return Rate. 40% Operational Efficiency. Built Around The Realities Of Every Industry We Serve.",

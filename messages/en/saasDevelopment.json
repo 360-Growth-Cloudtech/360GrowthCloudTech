@@ -29,7 +29,7 @@
     "paragraphs": [
       "Software as a service lets customers sign up, pay monthly and use your product in the browser or on their phone, while you update it for everyone at once. Building a successful SaaS product takes more than code: it needs the right MVP scope, secure multi-tenant architecture, smooth onboarding, reliable billing and the ability to scale as customers arrive.",
       "We are a SaaS development company that works with founders and established businesses on the whole journey: validating the idea, designing the product, building a SaaS MVP, launching to early customers, then iterating and scaling. Our SaaS developers handle frontend, backend, cloud infrastructure, subscriptions, analytics and integrations, so you can focus on customers and growth.",
-      "Whether you are developing a new SaaS product, adding a mobile app, or converting existing software into a cloud SaaS model, we bring the same senior team and transparent process. See <work>products we have built</work>, explore our <webapp>web application development</webapp> or <contact>share your SaaS idea</contact>."
+      "Whether you are developing a new SaaS product, adding a mobile app, or converting existing software into a cloud SaaS model, we bring the same senior team and transparent process. See <work>products we have built</work>, explore our <webapp>web application development</webapp> and <cloudapp>cloud application development</cloudapp> services, or <contact>share your SaaS idea</contact>."
     ],
     "highlightsTitle": "Every SaaS product we build has",
     "highlights": [
@@ -469,6 +469,10 @@
   "related": {
     "title": "Explore more",
     "links": [
+      {
+        "label": "Cloud application development",
+        "href": "/cloud-application-development"
+      },
       {
         "label": "Web application development",
         "href": "/web-application-development"

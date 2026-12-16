@@ -267,7 +267,8 @@
       "mobile-website-design": "Mobile Website Designing",
       "custom-web-design": "Custom Web Designing",
       "landing-page-design": "Landing Page Designing",
-      "brand-identity-design": "Design Identity Branding"
+      "brand-identity-design": "Design Identity Branding",
+      "cloud-application-development": "Cloud Application Development"
     }
   },
   "hub": {
@@ -441,6 +442,11 @@
           "title": "Cloud, AI, QA & Support",
           "subtitle": "Services that connect, automate, test and look after your software.",
           "items": [
+            {
+              "slug": "cloud-application-development",
+              "title": "Cloud Application Development",
+              "desc": "Custom cloud-native apps on AWS, Azure and Google Cloud."
+            },
             {
               "slug": "cloud-devops",
               "title": "Cloud & DevOps",

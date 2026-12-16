@@ -1,0 +1,450 @@
+{
+  "meta": {
+    "title": "Cloud Application Development Company",
+    "description": "Custom, cloud-native application development on AWS, Azure and Google Cloud for businesses in the USA, UK and India. Book a free consultation.",
+    "keywords": [
+      "cloud application development company",
+      "cloud application development services",
+      "cloud app development company",
+      "custom cloud application development",
+      "cloud based application development company",
+      "cloud-native application development",
+      "custom cloud automation services",
+      "cloud based web development services",
+      "cloud based mobile app development"
+    ]
+  },
+  "breadcrumbParent": {
+    "label": "Services",
+    "href": "/services"
+  },
+  "breadcrumb": "Cloud Application Development",
+  "layout": ["offerings", "tech", "industries", "process", "caseStudies", "outsourcing", "why"],
+  "form": {
+    "topic": "cloud application development",
+    "options": [
+      "Custom Cloud Application",
+      "Cloud Migration / Modernization",
+      "SaaS Product",
+      "Cloud-Based Web Application",
+      "Cloud-Based Mobile App",
+      "Serverless or Microservices Backend",
+      "Hire Dedicated Cloud Developers"
+    ]
+  },
+  "hero": {
+    "label": "Cloud Application Development Services",
+    "title": "Cloud Application Development Company Building",
+    "highlight": "Scalable, Secure Cloud-Native Apps",
+    "subtitle": "We design, build and run custom cloud applications on AWS, Azure and Google Cloud for growing companies in the USA, UK and India. Tell us what you need and get a clear plan from a senior cloud engineer."
+  },
+  "intro": {
+    "badge": "Custom Cloud Applications",
+    "title": "What Custom Cloud Application Development Means for Your Business",
+    "paragraphs": [
+      "A cloud application is software that lives on cloud infrastructure instead of a server in your office. Your team and customers reach it from a browser or phone, it grows when demand rises, and you pay for the capacity you use. As a cloud application development company, we build these applications from the ground up around your own workflows, data and users, rather than bending your business to fit a packaged tool.",
+      "Custom cloud application development makes sense when spreadsheets and disconnected tools start slowing you down, when an older on-premise system is expensive to keep alive, or when you want to launch a digital product that has to handle thousands of users without falling over. We work with founders, product teams, operations leaders and IT departments at small and mid-sized companies as well as larger enterprises.",
+      "Our engineers handle the whole job: architecture, backend and frontend development, mobile apps, automated deployment, security and ongoing support. Planning a larger system with complex approvals and integrations? Read about our <eads>enterprise application development</eads> work, see our <work>case studies</work>, or <contact>book a free consultation</contact>."
+    ],
+    "highlightsTitle": "What every cloud project includes",
+    "highlights": [
+      "Architecture designed for your traffic and budget",
+      "Infrastructure as code you can inspect and reuse",
+      "Automated CI/CD pipelines from the first sprint",
+      "Encryption, least-privilege access and audit logs",
+      "Monitoring, alerting and backups set up before launch",
+      "Full ownership of code, cloud accounts and data"
+    ]
+  },
+  "offerings": {
+    "badge": "Our Services",
+    "title": "Cloud Application Development Services",
+    "subtitle": "One cloud engineering team for new builds, migrations and the automation that keeps them running.",
+    "discuss": "Discuss this project",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "id": "custom",
+        "title": "Custom Cloud Application Development",
+        "desc": "Business applications designed around your processes and built to run on managed cloud services from day one.",
+        "bullets": [
+          "Requirements mapped to cloud services",
+          "Role-based access for every user type",
+          "Room to add features without a rewrite"
+        ]
+      },
+      {
+        "id": "cloudNative",
+        "title": "Cloud-Native & Microservices Apps",
+        "desc": "Applications split into small, independent services that deploy and scale separately, so one change never takes the whole system down.",
+        "bullets": [
+          "Containers and Kubernetes",
+          "Event-driven communication",
+          "Independent scaling per service"
+        ],
+        "href": "/cloud-devops"
+      },
+      {
+        "id": "saas",
+        "title": "SaaS Product Development",
+        "desc": "Subscription software with tenant isolation, billing, onboarding and admin tools, hosted on infrastructure that grows with your customer base.",
+        "bullets": [
+          "Multi-tenant data model",
+          "Plans, billing and usage tracking",
+          "Self-service onboarding"
+        ],
+        "href": "/saas-development"
+      },
+      {
+        "id": "cloudMigration",
+        "title": "Cloud Migration & Legacy Modernization",
+        "desc": "Move an existing application off ageing servers and rework the parts that hold it back, in planned stages that keep your users working.",
+        "bullets": [
+          "Assessment of what to move, rework or retire",
+          "Database and file migration with validation",
+          "Staged cut-over with a rollback plan"
+        ]
+      },
+      {
+        "id": "serverless",
+        "title": "Serverless Applications",
+        "desc": "Event-driven backends on AWS Lambda, Azure Functions or Google Cloud Functions that cost nothing when idle and scale on demand.",
+        "bullets": [
+          "Pay-per-use compute",
+          "Scheduled jobs and event triggers",
+          "No servers to patch"
+        ]
+      },
+      {
+        "id": "web",
+        "title": "Cloud-Based Web Applications",
+        "desc": "Customer portals, dashboards and internal tools delivered through the browser, backed by cloud databases and global content delivery.",
+        "bullets": [
+          "Fast pages on any device",
+          "Secure login and permissions",
+          "CDN and edge caching"
+        ],
+        "href": "/web-application-development"
+      },
+      {
+        "id": "mobile",
+        "title": "Cloud-Based Mobile Apps",
+        "desc": "iOS and Android apps with a cloud backend for sync, push notifications, file storage and real-time updates.",
+        "bullets": [
+          "Native or cross-platform apps",
+          "Offline mode with cloud sync",
+          "Push notifications and analytics"
+        ],
+        "href": "/mobile-app-development"
+      },
+      {
+        "id": "multiCloud",
+        "title": "Multi-Cloud on AWS, Azure & Google Cloud",
+        "desc": "Use the best service from each provider, or keep a second provider ready, without tying your code to a single vendor.",
+        "bullets": [
+          "Portable containers and Terraform",
+          "Provider-neutral architecture choices",
+          "Unified monitoring and cost reporting"
+        ]
+      },
+      {
+        "id": "cloudAutomation",
+        "title": "Cloud Automation & DevOps",
+        "desc": "Custom cloud automation services that remove manual steps from releases, infrastructure changes and day-to-day business workflows.",
+        "bullets": [
+          "CI/CD and infrastructure as code",
+          "Auto-scaling and self-healing setups",
+          "Workflow and AI-driven automation"
+        ],
+        "links": [
+          { "label": "Cloud & DevOps", "href": "/cloud-devops" },
+          { "label": "AI & automation", "href": "/ai-automation" }
+        ]
+      },
+      {
+        "id": "integrations",
+        "title": "Cloud API Integration",
+        "desc": "Connect your cloud application to payment providers, CRMs, ERPs and partner systems through secure, well-documented APIs.",
+        "bullets": [
+          "REST, GraphQL and webhooks",
+          "API gateways and rate limiting",
+          "Message queues for reliable delivery"
+        ],
+        "href": "/api-integration"
+      }
+    ]
+  },
+  "tech": {
+    "badge": "Platforms & Tech Stack",
+    "title": "Cloud Platforms and Technologies We Build With",
+    "subtitle": "We recommend the platform that suits your workload, team skills and budget, then build with tools your own engineers can maintain.",
+    "groups": [
+      {
+        "title": "Cloud Platforms",
+        "items": ["AWS", "Microsoft Azure", "Google Cloud"]
+      },
+      {
+        "title": "Containers",
+        "items": ["Docker", "Kubernetes", "Amazon EKS", "Azure AKS", "Google GKE", "Cloud Run"]
+      },
+      {
+        "title": "Serverless",
+        "items": ["AWS Lambda", "Azure Functions", "Cloud Functions", "API Gateway", "Event queues"]
+      },
+      {
+        "title": "CI/CD & IaC",
+        "items": ["GitHub Actions", "GitLab CI", "Azure DevOps", "Terraform", "Helm"]
+      },
+      {
+        "title": "Databases",
+        "items": ["PostgreSQL", "MySQL", "MongoDB", "DynamoDB", "Redis", "Firestore"]
+      }
+    ]
+  },
+  "industries": {
+    "badge": "Industries",
+    "title": "Cloud Applications for Your Industry",
+    "subtitle": "Each sector brings its own data rules, peak seasons and integrations. We plan the cloud setup around them.",
+    "items": [
+      {
+        "id": "travel",
+        "title": "Travel & Tourism",
+        "desc": "Booking engines, travel CRMs and quote tools that cope with seasonal spikes.",
+        "href": "/travel-software-development"
+      },
+      {
+        "id": "retail",
+        "title": "Retail",
+        "desc": "Inventory, order and store systems kept in sync across every channel.",
+        "href": "/retail-software-development"
+      },
+      {
+        "id": "healthcare",
+        "title": "Healthcare",
+        "desc": "Patient portals and clinical workflows with privacy controls built in.",
+        "href": "/healthcare-software-development"
+      },
+      {
+        "id": "logistics",
+        "title": "Logistics",
+        "desc": "Dispatch, tracking and warehouse apps with live location data.",
+        "href": "/logistics-software-development"
+      },
+      {
+        "id": "realEstate",
+        "title": "Real Estate",
+        "desc": "Listing platforms, tenant portals and lead management in the cloud.",
+        "href": "/real-estate-software-development"
+      },
+      {
+        "id": "fintech",
+        "title": "Fintech",
+        "desc": "Payment, lending and reporting apps with strong audit trails.",
+        "href": "/fintech-software-development"
+      },
+      {
+        "id": "manufacturing",
+        "title": "Manufacturing",
+        "desc": "Production dashboards, quality checks and supplier portals.",
+        "href": "/manufacturing-software-development"
+      },
+      {
+        "id": "education",
+        "title": "Education",
+        "desc": "Learning platforms and video courses that serve students anywhere.",
+        "href": "/education-software-development"
+      }
+    ]
+  },
+  "process": {
+    "badge": "How We Work",
+    "title": "Our Cloud Application Development Process",
+    "subtitle": "Seven steps that take you from first conversation to a monitored, supported application in production.",
+    "steps": [
+      {
+        "title": "Cloud discovery",
+        "desc": "We learn your goals, users, existing systems and compliance needs, and review any current hosting and costs."
+      },
+      {
+        "title": "Architecture & platform choice",
+        "desc": "We pick the cloud provider and services, design the data model and security, and estimate running costs before any code is written."
+      },
+      {
+        "title": "UX design & prototype",
+        "desc": "Clickable screens let your team test the main journeys and agree on scope early."
+      },
+      {
+        "title": "Agile development",
+        "desc": "Two-week sprints with a working demo at the end of each one, code reviews and automated tests on every change."
+      },
+      {
+        "title": "Security & performance testing",
+        "desc": "Load tests, vulnerability scans and access reviews confirm the application behaves well under real conditions."
+      },
+      {
+        "title": "Deployment",
+        "desc": "Infrastructure as code and CI/CD pipelines release the application to production, with staging environments for safe changes."
+      },
+      {
+        "title": "Monitoring & support",
+        "desc": "Dashboards, alerts, backups and cost reviews after launch, plus new features as your business changes."
+      }
+    ]
+  },
+  "caseStudies": {
+    "badge": "Our Work",
+    "title": "Cloud Projects We Have Delivered",
+    "subtitle": "A selection of applications we built and deployed on Google Cloud. Read the full write-ups for details.",
+    "readMore": "Read case study",
+    "viewAll": "View all case studies",
+    "items": [
+      {
+        "slug": "healthcare-ivr-platform",
+        "category": "HealthTech",
+        "title": "Patient Intake & IVR Platform",
+        "desc": "Patient intake with Twilio IVR call routing, digital consent and clinical assessment dashboards, built on Angular, Spring Boot and PostgreSQL and deployed on GCP Cloud Run."
+      },
+      {
+        "slug": "atory-hub",
+        "category": "PropTech",
+        "title": "B2B Architecture & Interiors Marketplace",
+        "desc": "A marketplace that combines design discovery, architect listings and scope estimation, running on Next.js, Spring Boot, PostgreSQL and Algolia on GCP Cloud Run."
+      },
+      {
+        "slug": "mahasu-travels-website",
+        "category": "Travel & Tourism",
+        "title": "Tour Booking Website",
+        "desc": "A tour package and destination website with technical SEO and a quote-first enquiry flow, built with Next.js and hosted on Google Cloud Run."
+      }
+    ]
+  },
+  "outsourcing": {
+    "badge": "Engagement Models",
+    "title": "Ways to Work With Our Cloud Team",
+    "subtitle": "Choose the model that fits your budget, timeline and in-house skills. You can switch as the project grows.",
+    "items": [
+      {
+        "id": "fixed",
+        "title": "Fixed Scope",
+        "desc": "An agreed feature list, milestones and price for a clearly defined cloud application or migration.",
+        "bestFor": "Defined projects and MVPs"
+      },
+      {
+        "id": "dedicated",
+        "title": "Dedicated Cloud Team",
+        "desc": "A cloud architect, developers, a DevOps engineer and QA working only on your product.",
+        "bestFor": "Ongoing product development"
+      },
+      {
+        "id": "augmentation",
+        "title": "Hire Cloud Developers",
+        "desc": "Experienced cloud developers who join your existing team, tools and sprint routine.",
+        "bestFor": "Adding capacity fast"
+      },
+      {
+        "id": "discovery",
+        "title": "Architecture Sprint",
+        "desc": "A short paid engagement that produces an architecture, cost estimate and delivery roadmap.",
+        "bestFor": "Planning before you commit"
+      }
+    ],
+    "pointsTitle": "Included whichever model you choose",
+    "points": [
+      "NDA signed before we see your code or data",
+      "Cloud accounts created in your name",
+      "Documented architecture and runbooks",
+      "Weekly demos and a shared task board",
+      "Code reviews and automated testing",
+      "Clean handover whenever you want it"
+    ],
+    "note": "Not sure which model fits? <contact>Talk it through with us</contact> and we will suggest one based on your scope and team."
+  },
+  "why": {
+    "badge": "Why 360CloudTech",
+    "title": "Why Businesses Choose 360CloudTech for Cloud Applications",
+    "subtitle": "Practical cloud engineering from a team that is easy to reach and open about how the work is going.",
+    "items": [
+      {
+        "title": "US and UK timezone overlap",
+        "desc": "Our working hours overlap with US and UK business days, so calls, reviews and urgent fixes happen while you are online."
+      },
+      {
+        "title": "Reply within 2 business hours",
+        "desc": "Questions and requests get a response from an engineer within two business hours, not a ticket queue."
+      },
+      {
+        "title": "Full IP ownership",
+        "desc": "You own the source code, infrastructure scripts, cloud accounts and data from the first commit."
+      },
+      {
+        "title": "Security by design",
+        "desc": "Encryption, least-privilege access, secrets management and audit logging are part of the architecture, not added at the end."
+      },
+      {
+        "title": "Cost-aware architecture",
+        "desc": "We size services to your real usage and review cloud bills after launch so spending stays predictable."
+      },
+      {
+        "title": "No vendor lock-in",
+        "desc": "Standard frameworks, containers and Terraform keep your options open if you change provider or bring work in-house."
+      }
+    ]
+  },
+  "faqs": {
+    "badge": "FAQs",
+    "title": "Cloud Application Development FAQs",
+    "subtitle": "Straight answers to the questions buyers ask us most often.",
+    "items": [
+      {
+        "q": "How much does cloud application development cost?",
+        "a": "Cost depends on the number of features, user roles, integrations and compliance requirements, as well as the cloud services the application uses. A focused MVP costs far less than a multi-tenant platform with many integrations. After a free consultation we give you a written estimate broken down by phase, plus an estimate of monthly cloud running costs."
+      },
+      {
+        "q": "How long does it take to build a cloud application?",
+        "a": "A small MVP often takes two to four months, while larger platforms are delivered in phases over six months or more. We agree a timeline with milestones after discovery, and you see working software in a demo at the end of every two-week sprint."
+      },
+      {
+        "q": "Should we choose AWS, Azure or Google Cloud?",
+        "a": "All three are reliable and secure. Azure often suits companies already using Microsoft 365 and Active Directory, AWS offers the widest range of services, and Google Cloud is strong for containers, data and analytics. We recommend a provider based on your workload, existing tools, team skills and budget, and we design the application so it is not locked to one vendor."
+      },
+      {
+        "q": "Can you migrate our existing application to the cloud?",
+        "a": "Yes. We start by assessing the application and deciding what to move as it is, what to rework and what to retire. Data is migrated and checked in stages, and we plan a cut-over with a rollback option so your users can keep working throughout."
+      },
+      {
+        "q": "How do you handle security and compliance?",
+        "a": "Security is part of the design: encryption in transit and at rest, least-privilege access, secrets management, audit logs and regular dependency scanning. If you need to meet requirements such as GDPR, HIPAA or SOC 2, we map the controls during discovery and build the application to support your audit."
+      },
+      {
+        "q": "Can a USA or UK company hire dedicated cloud developers from you?",
+        "a": "Yes. Companies in the USA and UK hire our dedicated cloud developers and DevOps engineers to work as part of their own team. They work with overlapping hours, join your stand-ups and use your tools, under an NDA, with full IP ownership staying with you."
+      },
+      {
+        "q": "Who owns the code and the cloud accounts?",
+        "a": "You do. Cloud accounts are set up in your company's name, and all source code, infrastructure scripts and documentation belong to you. You can bring the work in-house or move to another supplier at any time."
+      },
+      {
+        "q": "Do you provide support after launch?",
+        "a": "Yes. We offer monitoring, bug fixes, security updates, cost reviews and new feature development after go-live, on a monthly plan or as needed."
+      }
+    ]
+  },
+  "related": {
+    "title": "Explore more",
+    "links": [
+      { "label": "Cloud & DevOps", "href": "/cloud-devops" },
+      { "label": "SaaS development", "href": "/saas-development" },
+      { "label": "Enterprise application development", "href": "/enterprise-application-development" },
+      { "label": "Web application development", "href": "/web-application-development" },
+      { "label": "Mobile app development", "href": "/mobile-app-development" },
+      { "label": "API integration", "href": "/api-integration" },
+      { "label": "Case studies", "href": "/case-studies" }
+    ]
+  },
+  "cta": {
+    "title": "Ready to Plan Your Cloud Application?",
+    "subtitle": "Book a free 30-minute consultation with a senior cloud engineer. We will review your idea or existing system and outline the next steps, or message us on WhatsApp.",
+    "primary": "Book a Free 30-Minute Consultation",
+    "secondary": "Send a Message"
+  }
+}

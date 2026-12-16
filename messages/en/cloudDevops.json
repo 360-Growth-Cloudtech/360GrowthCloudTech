@@ -29,7 +29,7 @@
     "paragraphs": [
       "Many teams still deploy by hand, fear release days, discover outages from customers and watch cloud bills climb every month. DevOps fixes this by automating how software is built, tested, deployed and monitored, and by treating infrastructure as code that can be versioned, reviewed and repeated.",
       "As a DevOps service provider, we help you at whatever stage you are. Our DevOps consulting services assess your current setup and build a practical roadmap. Our engineers then implement CI/CD pipelines, containerise applications, migrate workloads to the cloud, set up monitoring and security, and optimise costs. If you prefer, we run it all for you as managed DevOps, also known as DevOps as a service.",
-      "We work with startups, SaaS companies and enterprises across public, private, hybrid and multi-cloud environments. Building a new product? See our <saas>SaaS development</saas> services, or <contact>book a free DevOps assessment</contact>."
+      "We work with startups, SaaS companies and enterprises across public, private, hybrid and multi-cloud environments. Building a new product? See our <cloudapp>cloud application development services</cloudapp> and <saas>SaaS development</saas>, or <contact>book a free DevOps assessment</contact>."
     ],
     "highlightsTitle": "What DevOps and cloud services deliver",
     "highlights": [
@@ -459,6 +459,10 @@
   "related": {
     "title": "Explore more",
     "links": [
+      {
+        "label": "Cloud application development",
+        "href": "/cloud-application-development"
+      },
       {
         "label": "SaaS development",
         "href": "/saas-development"

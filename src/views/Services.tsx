@@ -6,7 +6,7 @@ import { useTranslations } from "next-intl";
 import type { LucideIcon } from "lucide-react";
 import {
   AppWindow, ArrowRight, BrainCircuit, Building2, Check, ChevronDown, ChevronRight, ClipboardCheck,
-  CloudCog, Code2, Contact, Factory, Fingerprint, GraduationCap, Headset, HeartPulse, Landmark, Layers,
+  Cloud, CloudCog, Code2, Contact, Factory, Fingerprint, GraduationCap, Headset, HeartPulse, Landmark, Layers,
   LayoutTemplate, MessageSquareWarning, MonitorSmartphone, MousePointerClick, Palette, Plane, Plug,
   RefreshCw, ShieldCheck, ShoppingBag, ShoppingCart, Smartphone, Truck, Warehouse, Workflow, FileCode2,
   Database, Monitor, Gauge,
@@ -48,6 +48,7 @@ const SERVICE_ICONS: Record<string, LucideIcon> = {
   "mobile-website-design": MonitorSmartphone,
   "landing-page-design": MousePointerClick,
   "brand-identity-design": Fingerprint,
+  "cloud-application-development": Cloud,
   "cloud-devops": CloudCog,
   "ai-automation": BrainCircuit,
   "api-integration": Plug,

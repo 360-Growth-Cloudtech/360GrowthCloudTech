@@ -63,6 +63,7 @@ export const MENU_SERVICE_SLUGS = [
   "custom-web-design",
   "landing-page-design",
   "brand-identity-design",
+  "cloud-application-development",
 ] as const;
 
 export type MenuServiceSlug = (typeof MENU_SERVICE_SLUGS)[number];
@@ -79,6 +80,7 @@ export const SERVICE_MENU_GROUPS: { id: string; items: (ServiceSlug | MenuServic
       "crm-software-development",
       "online-complaint-management-system",
       "web-application-development",
+      "cloud-application-development",
       "it-asset-management-software",
       "qri-dashboard",
     ],
@@ -133,6 +135,7 @@ export const SERVICE_PAGE_SLUGS = [
   "brand-identity-design",
   "custom-enterprise-software",
   "enterprise-application-development",
+  "cloud-application-development",
   "mobile-app-development",
   "saas-development",
   "api-integration",
@@ -149,6 +152,7 @@ export const FOOTER_SERVICE_SLUGS: readonly (typeof SERVICE_PAGE_SLUGS)[number][
   "custom-software-development",
   "web-design",
   "web-application-development",
+  "cloud-application-development",
   "ecommerce-software-development",
   "crm-software-development",
   "mobile-app-development",

@@ -30,7 +30,7 @@
     "paragraphs": [
       "A web application is software that runs in the browser: a customer portal, a booking system, an admin dashboard, an online marketplace or a full SaaS product. Unlike a simple <wd>business website</wd> that mostly shows information, a web app lets people log in, enter data, make transactions and get work done, on any device, with nothing to install.",
       "Every web app has two halves. The frontend is everything users see and click, and it needs to be fast, clear and accessible. The backend is the engine behind it: business logic, databases, security, integrations and APIs. We handle both, plus UI/UX design, testing, deployment and maintenance, so you have one accountable team from first sketch to live product.",
-      "We build with proven technology such as React, Angular and Next.js on the front end, and Python (Django, Flask), Java, .NET and PHP (Laravel) on the back end, choosing what suits your project rather than what is fashionable. See <work>web apps we have built</work>, explore our <csd>custom software development</csd> or <contact>tell us about your idea</contact>."
+      "We build with proven technology such as React, Angular and Next.js on the front end, and Python (Django, Flask), Java, .NET and PHP (Laravel) on the back end, choosing what suits your project rather than what is fashionable. See <work>web apps we have built</work>, explore our <csd>custom software development</csd> and <cloudapp>cloud application development services</cloudapp>, or <contact>tell us about your idea</contact>."
     ],
     "highlightsTitle": "Every web app we build is",
     "highlights": [
@@ -473,6 +473,10 @@
       {
         "label": "Web design & website development",
         "href": "/web-design"
+      },
+      {
+        "label": "Cloud application development",
+        "href": "/cloud-application-development"
       },
       {
         "label": "SaaS development",

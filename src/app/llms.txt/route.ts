@@ -18,6 +18,7 @@ export function GET() {
 - [Web Application Development](${SITE_URL}/web-application-development): High-performance web apps, PWAs, customer portals, and internal tools built on Next.js, React, Node.js, and Python.
 - [Mobile App Development](${SITE_URL}/mobile-app-development): Native iOS, Android, Flutter, and React Native mobile applications.
 - [AI & Automation](${SITE_URL}/ai-automation): Custom AI agents, LLM integrations, document intelligence, and automated process pipelines.
+- [Cloud Application Development](${SITE_URL}/cloud-application-development): Custom cloud-native applications, SaaS products, serverless backends and cloud migrations on AWS, Azure and Google Cloud.
 - [Cloud & DevOps](${SITE_URL}/cloud-devops): AWS, Google Cloud, Azure infrastructure management, Docker/Kubernetes containerization, CI/CD, and cost optimization.
 - [SaaS Development](${SITE_URL}/saas-development): Multi-tenant architecture, subscription billing, tenant isolation, and B2B SaaS platforms.
 - [Ecommerce Software Development](${SITE_URL}/ecommerce-software-development): Custom B2B/D2C stores, multi-vendor marketplaces, and headless commerce.

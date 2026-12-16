@@ -35,6 +35,7 @@ const NAMESPACES = [
   "brandIdentityDesign",
   "customEnterpriseSoftware",
   "enterpriseApplicationDevelopment",
+  "cloudApplicationDevelopment",
   "mobileAppDevelopment",
   "saasDevelopment",
   "apiIntegration",

@@ -38,7 +38,7 @@
     "paragraphs": [
       "Modern enterprises outgrow off-the-shelf tools that impose expensive per-user licensing fees and rigid workflows. Our enterprise application development services are built to engineer high-velocity, secure software tailored precisely around your operational processes, multi-level approvals, and growth targets.",
       "As a full-cycle enterprise application development company, we take your vision from blueprint to production: cloud-native backend engineering, high-performance web portals, and cross-platform enterprise mobile apps. Every application is built with single sign-on (SSO), role-based access control, bank-grade encryption, and automated CI/CD pipelines right from sprint one.",
-      "Whether you are modernizing a legacy system or launching custom enterprise software solutions across multi-location teams, our dedicated enterprise application developers deliver clean, maintainable architecture with 100% IP ownership. Explore our <ces>custom enterprise software</ces>, review our <work>cloud software development case studies</work>, or <contact>talk to an enterprise architect</contact>."
+      "Whether you are modernizing a legacy system or launching custom enterprise software solutions across multi-location teams, our dedicated enterprise application developers deliver clean, maintainable architecture with 100% IP ownership. Explore our <ces>custom enterprise software</ces> and <cloudapp>cloud application development</cloudapp> services, review our <work>cloud software development case studies</work>, or <contact>talk to an enterprise architect</contact>."
     ],
     "highlightsTitle": "Enterprise-grade guarantees on every project",
     "highlights": [
@@ -173,7 +173,16 @@
           "Microservices architecture",
           "Auto-scaling"
         ],
-        "href": "/cloud-devops"
+        "links": [
+          {
+            "label": "Cloud application development",
+            "href": "/cloud-application-development"
+          },
+          {
+            "label": "Cloud & DevOps",
+            "href": "/cloud-devops"
+          }
+        ]
       },
       {
         "id": "design",
@@ -217,10 +226,16 @@
         "href": "/logistics-software-development"
       },
       {
+        "id": "travel",
+        "title": "Travel & Tourism",
+        "desc": "Booking, itinerary and travel operations apps.",
+        "href": "/travel-software-development"
+      },
+      {
         "id": "retail",
         "title": "Retail",
         "desc": "Store operations, dealer and sales force apps.",
-        "href": "/ecommerce-software-development"
+        "href": "/retail-software-development"
       },
       {
         "id": "education",

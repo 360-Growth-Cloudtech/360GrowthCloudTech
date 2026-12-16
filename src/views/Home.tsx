@@ -860,14 +860,25 @@ export default function Home() {
         subtitle={t("enterpriseServices.subtitle")}
         linkToDetails
         footer={
-          <Magnetic strength={10}>
-            <button
-              onClick={() => setOpen(true)}
-              className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-foreground shadow-lg transition-colors hover:bg-white/90"
-            >
-              {t("enterpriseServices.cta")}
-            </button>
-          </Magnetic>
+          <>
+            <Magnetic strength={10}>
+              <button
+                onClick={() => setOpen(true)}
+                className="inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm font-bold text-foreground shadow-lg transition-colors hover:bg-white/90"
+              >
+                {t("enterpriseServices.cta")}
+              </button>
+            </Magnetic>
+            <p className="mt-6 text-sm text-white/75">
+              {t.rich("enterpriseServices.cloudLink", {
+                cloudapp: (chunks) => (
+                  <Link href="/cloud-application-development" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">
+                    {chunks}
+                  </Link>
+                ),
+              })}
+            </p>
+          </>
         }
       />
 

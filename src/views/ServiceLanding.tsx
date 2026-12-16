@@ -1,6 +1,6 @@
 "use client";
 
-import { useState, type ReactNode } from "react";
+import { Fragment, useState, type ReactNode } from "react";
 import { useTranslations } from "next-intl";
 import { toast } from "sonner";
 import type { LucideIcon } from "lucide-react";
@@ -34,7 +34,19 @@ import { whatsappUrl, CONTACT_WHATSAPP_URL } from "@/lib/contact";
  * All copy comes from one messages namespace; optional sections render only when their key exists.
  */
 
-type Offering = { id: string; title: string; desc: string; bullets: string[]; href?: string };
+type Offering = {
+  id: string;
+  title: string;
+  desc: string;
+  bullets: string[];
+  href?: string;
+  /** Several labelled links instead of one "Learn more" (e.g. a card spanning two service pages). */
+  links?: { label: string; href: string }[];
+};
+type CaseStudyCard = { slug: string; category: string; title: string; desc: string };
+
+/** Default order of the sections between the intro and the FAQs; a page can override it with `layout`. */
+const DEFAULT_ORDER = ["offerings", "industries", "comparison", "outsourcing", "process", "tech", "why", "cost", "caseStudies"];
 type LinkedItem = { id: string; title: string; desc: string; href: string };
 
 /** Card icons, looked up by each item's `id` in the page's messages. */
@@ -255,6 +267,11 @@ const ICONS: Record<string, LucideIcon> = {
   education: GraduationCap,
   travel: Plane,
   retail: ShoppingBag,
+  // cloud application development
+  cloudNative: Boxes,
+  serverless: Zap,
+  multiCloud: Network,
+  cloudAutomation: Cog,
   // engagement models
   dedicated: Users,
   augmentation: Clock,
@@ -280,6 +297,8 @@ const inlineLinks = {
   static: (chunks: ReactNode) => <Link href="/static-website-design" className={linkClass}>{chunks}</Link>,
   dynamic: (chunks: ReactNode) => <Link href="/dynamic-website-design" className={linkClass}>{chunks}</Link>,
   webapp: (chunks: ReactNode) => <Link href="/web-application-development" className={linkClass}>{chunks}</Link>,
+  eads: (chunks: ReactNode) => <Link href="/enterprise-application-development" className={linkClass}>{chunks}</Link>,
+  cloudapp: (chunks: ReactNode) => <Link href="/cloud-application-development" className={linkClass}>{chunks}</Link>,
   complaint: (chunks: ReactNode) => (
     <Link href="/online-complaint-management-system" className={linkClass}>{chunks}</Link>
   ),
@@ -442,6 +461,274 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
   const faqs = t.raw("faqs.items") as { q: string; a: string }[];
   const related = t.raw("related.links") as { label: string; href: string }[];
 
+  /** Middle sections, rendered in `layout` order (pages may set their own in messages). */
+  const sections: Record<string, ReactNode> = {
+    // ── Services offered ────────────────────────────────────────────
+    offerings: (
+      <section className="border-t border-border/60 bg-slate-50 py-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionIntro badge={t("offerings.badge")} title={t("offerings.title")} subtitle={t("offerings.subtitle")} />
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {offerings.map((item, i) => {
+              const Icon = ICONS[item.id] ?? Layers;
+              return (
+                <Reveal key={item.id} delay={(i % 3) * 0.06} duration={0.5} className="h-full">
+                  <article id={item.id} className="flex h-full scroll-mt-32 flex-col rounded-2xl border border-border/80 bg-white p-7 text-left shadow-sm transition-all hover:border-primary/40 hover:shadow-md">
+                    <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                      <Icon size={22} />
+                    </span>
+                    <h3 className="mb-2 text-lg font-bold text-foreground">{item.title}</h3>
+                    <p className="mb-5 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
+                    <ul className="mb-6 space-y-2">
+                      {item.bullets.map((b) => (
+                        <li key={b} className="flex items-start gap-2 text-sm text-foreground/80">
+                          <Check size={15} className="mt-0.5 shrink-0 text-primary" />
+                          {b}
+                        </li>
+                      ))}
+                    </ul>
+                    {item.links ? (
+                      <div className="mt-auto flex flex-wrap gap-x-5 gap-y-2">
+                        {item.links.map((l) => (
+                          <Link key={l.href} href={l.href} className="inline-flex items-center gap-1 text-sm font-bold text-primary transition-all hover:gap-2">
+                            {l.label} <ArrowRight size={14} />
+                          </Link>
+                        ))}
+                      </div>
+                    ) : item.href ? (
+                      <Link href={item.href} className="mt-auto inline-flex items-center gap-1 text-sm font-bold text-primary transition-all hover:gap-2">
+                        {t("offerings.learnMore")} <ArrowRight size={14} />
+                      </Link>
+                    ) : (
+                      <button
+                        type="button"
+                        onClick={() => setOpen(true)}
+                        className="mt-auto inline-flex items-center gap-1 text-left text-sm font-bold text-primary transition-all hover:gap-2"
+                      >
+                        {t("offerings.discuss")} <ArrowRight size={14} />
+                      </button>
+                    )}
+                  </article>
+                </Reveal>
+              );
+            })}
+          </div>
+        </div>
+      </section>
+      ),
+    // ── Industries / business types (optional) ──────────────────────
+    industries: t.has("industries") && (
+        <section className="border-t border-border/60 bg-white py-24">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionIntro badge={t("industries.badge")} title={t("industries.title")} subtitle={t("industries.subtitle")} />
+            <IconCardGrid items={t.raw("industries.items") as LinkedItem[]} columns="lg:grid-cols-4" bg="bg-slate-50" />
+          </div>
+        </section>
+      ),
+    // ── Ready-made vs custom comparison (optional) ──────────────────
+    comparison: t.has("comparison") && (
+        <section className="border-t border-border/60 bg-slate-50 py-24">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionIntro badge={t("comparison.badge")} title={t("comparison.title")} subtitle={t("comparison.subtitle")} />
+            <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 md:grid-cols-2">
+              {(t.raw("comparison.columns") as { title: string; bestFor: string; pros: string[]; cons: string[] }[]).map((col, i) => (
+                <Reveal key={col.title} delay={i * 0.08} className="h-full">
+                  <div className={`h-full rounded-2xl border p-7 text-left ${i === 1 ? "border-primary/40 bg-white shadow-lg" : "border-border/80 bg-white"}`}>
+                    <h3 className="mb-1 text-lg font-bold text-foreground">{col.title}</h3>
+                    <p className="mb-5 text-sm font-semibold text-primary">{col.bestFor}</p>
+                    <ul className="space-y-2.5">
+                      {col.pros.map((p) => (
+                        <li key={p} className="flex items-start gap-2 text-sm text-foreground/85">
+                          <Check size={16} className="mt-0.5 shrink-0 text-emerald-600" />
+                          {p}
+                        </li>
+                      ))}
+                      {col.cons.map((c) => (
+                        <li key={c} className="flex items-start gap-2 text-sm text-foreground/70">
+                          <X size={16} className="mt-0.5 shrink-0 text-red-500" />
+                          {c}
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal className="mx-auto mt-8 max-w-3xl text-center">
+              <p className="text-sm leading-relaxed text-slate-600">{t.rich("comparison.note", inlineLinks)}</p>
+            </Reveal>
+          </div>
+        </section>
+      ),
+    // ── Outsourcing / engagement models (optional) ──────────────────
+    outsourcing: t.has("outsourcing") && (
+        <section className="border-t border-border/60 bg-slate-50 py-24">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionIntro badge={t("outsourcing.badge")} title={t("outsourcing.title")} subtitle={t("outsourcing.subtitle")} />
+            <div className="mx-auto mb-10 grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {(t.raw("outsourcing.items") as { id: string; title: string; desc: string; bestFor: string }[]).map((m, i) => {
+                const Icon = ICONS[m.id] ?? Briefcase;
+                return (
+                  <Reveal key={m.id} delay={i * 0.06} duration={0.5} className="h-full">
+                    <div className="flex h-full flex-col rounded-2xl border border-border/80 bg-white p-6 text-left">
+                      <Icon size={22} className="mb-4 text-primary" />
+                      <h3 className="mb-2 text-base font-bold text-foreground">{m.title}</h3>
+                      <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{m.desc}</p>
+                      <p className="mt-auto text-xs font-semibold text-primary">{m.bestFor}</p>
+                    </div>
+                  </Reveal>
+                );
+              })}
+            </div>
+            <Reveal className="mx-auto max-w-6xl">
+              <div className="grid grid-cols-1 gap-8 rounded-3xl bg-foreground p-8 text-white sm:p-10 lg:grid-cols-12">
+                <div className="text-left lg:col-span-7">
+                  <h3 className="mb-5 text-lg font-bold sm:text-xl">{t("outsourcing.pointsTitle")}</h3>
+                  <ul className="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
+                    {(t.raw("outsourcing.points") as string[]).map((p) => (
+                      <li key={p} className="flex items-start gap-2 text-sm text-white/85">
+                        <Check size={16} className="mt-0.5 shrink-0 text-brand-400" />
+                        {p}
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+                <div className="flex items-center text-left lg:col-span-5">
+                  <p className="text-sm leading-relaxed text-white/75 [&_a]:text-brand-300">
+                    {t.rich("outsourcing.note", inlineLinks)}
+                  </p>
+                </div>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+      ),
+    // ── Process ─────────────────────────────────────────────────────
+    process: (
+      <section className="border-t border-border/60 bg-white py-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionIntro badge={t("process.badge")} title={t("process.title")} subtitle={t("process.subtitle")} />
+          <ol className="mx-auto max-w-4xl space-y-4">
+            {steps.map((step, i) => (
+              <Reveal key={step.title} delay={i * 0.04} duration={0.45}>
+                <li className="flex gap-5 rounded-2xl border border-border/80 bg-slate-50 p-6 text-left">
+                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary text-base font-bold text-white">
+                    {String(i + 1).padStart(2, "0")}
+                  </span>
+                  <div>
+                    <h3 className="mb-1.5 text-base font-bold text-foreground sm:text-lg">{step.title}</h3>
+                    <p className="text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
+                  </div>
+                </li>
+              </Reveal>
+            ))}
+          </ol>
+        </div>
+      </section>
+      ),
+    // ── Technologies / features as chip groups (optional) ───────────
+    tech: t.has("tech") && (
+        <section className="border-t border-border/60 bg-slate-50 py-24">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionIntro badge={t("tech.badge")} title={t("tech.title")} subtitle={t("tech.subtitle")} />
+            <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
+              {(t.raw("tech.groups") as { title: string; items: string[] }[]).map((g) => (
+                <Reveal key={g.title} className="h-full">
+                  <div className="h-full rounded-2xl border border-border/80 bg-white p-6 text-left">
+                    <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-primary">{g.title}</h3>
+                    <ul className="flex flex-wrap gap-2">
+                      {g.items.map((item) => (
+                        <li key={item} className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{item}</li>
+                      ))}
+                    </ul>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+          </div>
+        </section>
+      ),
+    // ── Why us ──────────────────────────────────────────────────────
+    why: (
+      <section className="border-t border-border/60 bg-white py-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionIntro badge={t("why.badge")} title={t("why.title")} subtitle={t("why.subtitle")} />
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+            {whyItems.map((item, i) => (
+              <Reveal key={item.title} delay={(i % 3) * 0.06} duration={0.5} className="h-full">
+                <div className="h-full rounded-2xl border border-border/80 bg-slate-50 p-7 text-left">
+                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                    <Check size={20} />
+                  </span>
+                  <h3 className="mb-2 text-base font-bold text-foreground sm:text-lg">{item.title}</h3>
+                  <p className="text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+      ),
+    // ── Cost (optional) ─────────────────────────────────────────────
+    cost: t.has("cost") && (
+        <section className="border-t border-border/60 bg-slate-50 py-24">
+          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+            <SectionIntro badge={t("cost.badge")} title={t("cost.title")} subtitle={t("cost.subtitle")} />
+            <div className="mx-auto mb-8 grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">
+              {(t.raw("cost.tiers") as { name: string; price: string; timeline: string; desc: string }[]).map((tier, i) => (
+                <Reveal key={tier.name} delay={i * 0.08} duration={0.5} className="h-full">
+                  <div className="flex h-full flex-col rounded-2xl border border-border/80 bg-white p-7 text-left shadow-sm">
+                    <h3 className="mb-4 text-lg font-bold text-foreground">{tier.name}</h3>
+                    <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{t("cost.budgetLabel")}</p>
+                    <p className="display-heading mb-3 text-2xl text-primary sm:text-3xl">{tier.price}</p>
+                    <p className="mb-4 text-xs font-semibold text-foreground/80">{t("cost.timelineLabel")}: {tier.timeline}</p>
+                    <p className="text-sm leading-relaxed text-muted-foreground">{tier.desc}</p>
+                  </div>
+                </Reveal>
+              ))}
+            </div>
+            <Reveal className="mx-auto max-w-3xl text-center">
+              <p className="mb-6 text-sm leading-relaxed text-slate-600">{t("cost.note")}</p>
+              <Magnetic strength={10}>
+                <button onClick={() => setOpen(true)} className="btn-primary">{t("cost.cta")}</button>
+              </Magnetic>
+            </Reveal>
+          </div>
+        </section>
+      ),
+    // ── Case studies (optional): only slugs that exist under /case-studies ──
+    caseStudies: t.has("caseStudies") && (
+      <section className="border-t border-border/60 bg-slate-50 py-24">
+        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+          <SectionIntro badge={t("caseStudies.badge")} title={t("caseStudies.title")} subtitle={t("caseStudies.subtitle")} />
+          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">
+            {(t.raw("caseStudies.items") as CaseStudyCard[]).map((study, i) => (
+              <Reveal key={study.slug} delay={i * 0.06} duration={0.5} className="h-full">
+                <Link
+                  href={`/case-studies/${study.slug}`}
+                  className="group flex h-full flex-col rounded-2xl border border-border/80 bg-white p-7 text-left shadow-sm transition-all hover:-translate-y-1 hover:border-primary/40 hover:shadow-md"
+                >
+                  <span className="mb-3 text-xs font-bold uppercase tracking-wider text-primary">{study.category}</span>
+                  <h3 className="mb-2 text-lg font-bold text-foreground">{study.title}</h3>
+                  <p className="mb-5 text-sm leading-relaxed text-muted-foreground">{study.desc}</p>
+                  <span className="mt-auto inline-flex items-center gap-1 text-sm font-bold text-primary transition-all group-hover:gap-2">
+                    {t("caseStudies.readMore")} <ArrowRight size={14} />
+                  </span>
+                </Link>
+              </Reveal>
+            ))}
+          </div>
+          <Reveal className="mt-10 text-center">
+            <Link href="/case-studies" className="inline-flex items-center gap-1.5 text-sm font-bold text-primary hover:gap-2.5 transition-all">
+              {t("caseStudies.viewAll")} <ArrowRight size={15} />
+            </Link>
+          </Reveal>
+        </div>
+      </section>
+    ),
+  };
+  const order = t.has("layout") ? (t.raw("layout") as string[]) : DEFAULT_ORDER;
+
   return (
     <div data-testid={`${ns}-page`} className="overflow-x-hidden">
       <PageHero
@@ -510,232 +797,9 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
         </div>
       </section>
 
-      {/* ── Services offered ──────────────────────────────────────────── */}
-      <section className="border-t border-border/60 bg-slate-50 py-24">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionIntro badge={t("offerings.badge")} title={t("offerings.title")} subtitle={t("offerings.subtitle")} />
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {offerings.map((item, i) => {
-              const Icon = ICONS[item.id] ?? Layers;
-              return (
-                <Reveal key={item.id} delay={(i % 3) * 0.06} duration={0.5} className="h-full">
-                  <article id={item.id} className="flex h-full scroll-mt-32 flex-col rounded-2xl border border-border/80 bg-white p-7 text-left shadow-sm transition-all hover:border-primary/40 hover:shadow-md">
-                    <span className="mb-5 flex h-12 w-12 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                      <Icon size={22} />
-                    </span>
-                    <h3 className="mb-2 text-lg font-bold text-foreground">{item.title}</h3>
-                    <p className="mb-5 text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
-                    <ul className="mb-6 space-y-2">
-                      {item.bullets.map((b) => (
-                        <li key={b} className="flex items-start gap-2 text-sm text-foreground/80">
-                          <Check size={15} className="mt-0.5 shrink-0 text-primary" />
-                          {b}
-                        </li>
-                      ))}
-                    </ul>
-                    {item.href ? (
-                      <Link href={item.href} className="mt-auto inline-flex items-center gap-1 text-sm font-bold text-primary transition-all hover:gap-2">
-                        {t("offerings.learnMore")} <ArrowRight size={14} />
-                      </Link>
-                    ) : (
-                      <button
-                        type="button"
-                        onClick={() => setOpen(true)}
-                        className="mt-auto inline-flex items-center gap-1 text-left text-sm font-bold text-primary transition-all hover:gap-2"
-                      >
-                        {t("offerings.discuss")} <ArrowRight size={14} />
-                      </button>
-                    )}
-                  </article>
-                </Reveal>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Industries / business types (optional) ────────────────────── */}
-      {t.has("industries") && (
-        <section className="border-t border-border/60 bg-white py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionIntro badge={t("industries.badge")} title={t("industries.title")} subtitle={t("industries.subtitle")} />
-            <IconCardGrid items={t.raw("industries.items") as LinkedItem[]} columns="lg:grid-cols-4" bg="bg-slate-50" />
-          </div>
-        </section>
-      )}
-
-      {/* ── Ready-made vs custom comparison (optional) ────────────────── */}
-      {t.has("comparison") && (
-        <section className="border-t border-border/60 bg-slate-50 py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionIntro badge={t("comparison.badge")} title={t("comparison.title")} subtitle={t("comparison.subtitle")} />
-            <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 md:grid-cols-2">
-              {(t.raw("comparison.columns") as { title: string; bestFor: string; pros: string[]; cons: string[] }[]).map((col, i) => (
-                <Reveal key={col.title} delay={i * 0.08} className="h-full">
-                  <div className={`h-full rounded-2xl border p-7 text-left ${i === 1 ? "border-primary/40 bg-white shadow-lg" : "border-border/80 bg-white"}`}>
-                    <h3 className="mb-1 text-lg font-bold text-foreground">{col.title}</h3>
-                    <p className="mb-5 text-sm font-semibold text-primary">{col.bestFor}</p>
-                    <ul className="space-y-2.5">
-                      {col.pros.map((p) => (
-                        <li key={p} className="flex items-start gap-2 text-sm text-foreground/85">
-                          <Check size={16} className="mt-0.5 shrink-0 text-emerald-600" />
-                          {p}
-                        </li>
-                      ))}
-                      {col.cons.map((c) => (
-                        <li key={c} className="flex items-start gap-2 text-sm text-foreground/70">
-                          <X size={16} className="mt-0.5 shrink-0 text-red-500" />
-                          {c}
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-            <Reveal className="mx-auto mt-8 max-w-3xl text-center">
-              <p className="text-sm leading-relaxed text-slate-600">{t.rich("comparison.note", inlineLinks)}</p>
-            </Reveal>
-          </div>
-        </section>
-      )}
-
-      {/* ── Outsourcing / engagement models (optional) ────────────────── */}
-      {t.has("outsourcing") && (
-        <section className="border-t border-border/60 bg-slate-50 py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionIntro badge={t("outsourcing.badge")} title={t("outsourcing.title")} subtitle={t("outsourcing.subtitle")} />
-            <div className="mx-auto mb-10 grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-              {(t.raw("outsourcing.items") as { id: string; title: string; desc: string; bestFor: string }[]).map((m, i) => {
-                const Icon = ICONS[m.id] ?? Briefcase;
-                return (
-                  <Reveal key={m.id} delay={i * 0.06} duration={0.5} className="h-full">
-                    <div className="flex h-full flex-col rounded-2xl border border-border/80 bg-white p-6 text-left">
-                      <Icon size={22} className="mb-4 text-primary" />
-                      <h3 className="mb-2 text-base font-bold text-foreground">{m.title}</h3>
-                      <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{m.desc}</p>
-                      <p className="mt-auto text-xs font-semibold text-primary">{m.bestFor}</p>
-                    </div>
-                  </Reveal>
-                );
-              })}
-            </div>
-            <Reveal className="mx-auto max-w-6xl">
-              <div className="grid grid-cols-1 gap-8 rounded-3xl bg-foreground p-8 text-white sm:p-10 lg:grid-cols-12">
-                <div className="text-left lg:col-span-7">
-                  <h3 className="mb-5 text-lg font-bold sm:text-xl">{t("outsourcing.pointsTitle")}</h3>
-                  <ul className="grid grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
-                    {(t.raw("outsourcing.points") as string[]).map((p) => (
-                      <li key={p} className="flex items-start gap-2 text-sm text-white/85">
-                        <Check size={16} className="mt-0.5 shrink-0 text-brand-400" />
-                        {p}
-                      </li>
-                    ))}
-                  </ul>
-                </div>
-                <div className="flex items-center text-left lg:col-span-5">
-                  <p className="text-sm leading-relaxed text-white/75 [&_a]:text-brand-300">
-                    {t.rich("outsourcing.note", inlineLinks)}
-                  </p>
-                </div>
-              </div>
-            </Reveal>
-          </div>
-        </section>
-      )}
-
-      {/* ── Process ───────────────────────────────────────────────────── */}
-      <section className="border-t border-border/60 bg-white py-24">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionIntro badge={t("process.badge")} title={t("process.title")} subtitle={t("process.subtitle")} />
-          <ol className="mx-auto max-w-4xl space-y-4">
-            {steps.map((step, i) => (
-              <Reveal key={step.title} delay={i * 0.04} duration={0.45}>
-                <li className="flex gap-5 rounded-2xl border border-border/80 bg-slate-50 p-6 text-left">
-                  <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-primary text-base font-bold text-white">
-                    {String(i + 1).padStart(2, "0")}
-                  </span>
-                  <div>
-                    <h3 className="mb-1.5 text-base font-bold text-foreground sm:text-lg">{step.title}</h3>
-                    <p className="text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
-                  </div>
-                </li>
-              </Reveal>
-            ))}
-          </ol>
-        </div>
-      </section>
-
-      {/* ── Technologies / features as chip groups (optional) ─────────── */}
-      {t.has("tech") && (
-        <section className="border-t border-border/60 bg-slate-50 py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionIntro badge={t("tech.badge")} title={t("tech.title")} subtitle={t("tech.subtitle")} />
-            <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
-              {(t.raw("tech.groups") as { title: string; items: string[] }[]).map((g) => (
-                <Reveal key={g.title} className="h-full">
-                  <div className="h-full rounded-2xl border border-border/80 bg-white p-6 text-left">
-                    <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-primary">{g.title}</h3>
-                    <ul className="flex flex-wrap gap-2">
-                      {g.items.map((item) => (
-                        <li key={item} className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{item}</li>
-                      ))}
-                    </ul>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-          </div>
-        </section>
-      )}
-
-      {/* ── Why us ────────────────────────────────────────────────────── */}
-      <section className="border-t border-border/60 bg-white py-24">
-        <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-          <SectionIntro badge={t("why.badge")} title={t("why.title")} subtitle={t("why.subtitle")} />
-          <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
-            {whyItems.map((item, i) => (
-              <Reveal key={item.title} delay={(i % 3) * 0.06} duration={0.5} className="h-full">
-                <div className="h-full rounded-2xl border border-border/80 bg-slate-50 p-7 text-left">
-                  <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
-                    <Check size={20} />
-                  </span>
-                  <h3 className="mb-2 text-base font-bold text-foreground sm:text-lg">{item.title}</h3>
-                  <p className="text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
-                </div>
-              </Reveal>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ── Cost (optional) ───────────────────────────────────────────── */}
-      {t.has("cost") && (
-        <section className="border-t border-border/60 bg-slate-50 py-24">
-          <div className="container mx-auto px-4 sm:px-6 lg:px-8">
-            <SectionIntro badge={t("cost.badge")} title={t("cost.title")} subtitle={t("cost.subtitle")} />
-            <div className="mx-auto mb-8 grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-3">
-              {(t.raw("cost.tiers") as { name: string; price: string; timeline: string; desc: string }[]).map((tier, i) => (
-                <Reveal key={tier.name} delay={i * 0.08} duration={0.5} className="h-full">
-                  <div className="flex h-full flex-col rounded-2xl border border-border/80 bg-white p-7 text-left shadow-sm">
-                    <h3 className="mb-4 text-lg font-bold text-foreground">{tier.name}</h3>
-                    <p className="text-xs font-semibold uppercase tracking-wide text-muted-foreground">{t("cost.budgetLabel")}</p>
-                    <p className="display-heading mb-3 text-2xl text-primary sm:text-3xl">{tier.price}</p>
-                    <p className="mb-4 text-xs font-semibold text-foreground/80">{t("cost.timelineLabel")}: {tier.timeline}</p>
-                    <p className="text-sm leading-relaxed text-muted-foreground">{tier.desc}</p>
-                  </div>
-                </Reveal>
-              ))}
-            </div>
-            <Reveal className="mx-auto max-w-3xl text-center">
-              <p className="mb-6 text-sm leading-relaxed text-slate-600">{t("cost.note")}</p>
-              <Magnetic strength={10}>
-                <button onClick={() => setOpen(true)} className="btn-primary">{t("cost.cta")}</button>
-              </Magnetic>
-            </Reveal>
-          </div>
-        </section>
-      )}
+      {order.map((key) => (
+        <Fragment key={key}>{sections[key]}</Fragment>
+      ))}
 
       {/* ── FAQs (answers stay in the DOM for crawlers) ───────────────── */}
       <section className="border-t border-border/60 bg-white py-24">

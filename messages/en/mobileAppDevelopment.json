@@ -30,7 +30,7 @@
     "paragraphs": [
       "Your customers and employees spend most of their screen time in apps. A well-built mobile app puts your business on their home screen, makes ordering, booking or paying effortless and keeps people coming back with timely notifications. A poorly built one gets uninstalled within days.",
       "As a mobile app development company, we handle every step: product strategy, UI/UX design, Android and iOS development, backend and APIs, testing on real devices, app store publishing and ongoing maintenance. We build native apps in Kotlin and Swift when performance matters most, and cross-platform apps in Flutter or React Native when you want one codebase for both platforms.",
-      "We work with startups launching an MVP and businesses adding apps to their existing systems, including ecommerce, healthcare, fintech, education and logistics apps. See <work>apps we have delivered</work>, explore our <webapp>web application development</webapp> or <contact>tell us about your app idea</contact>."
+      "We work with startups launching an MVP and businesses adding apps to their existing systems, including ecommerce, healthcare, fintech, education and logistics apps. See <work>apps we have delivered</work>, explore our <webapp>web application development</webapp> and <cloudapp>cloud application development</cloudapp> services, or <contact>tell us about your app idea</contact>."
     ],
     "highlightsTitle": "Every app we build includes",
     "highlights": [
@@ -472,6 +472,10 @@
       {
         "label": "Web application development",
         "href": "/web-application-development"
+      },
+      {
+        "label": "Cloud application development",
+        "href": "/cloud-application-development"
       },
       {
         "label": "SaaS development",
