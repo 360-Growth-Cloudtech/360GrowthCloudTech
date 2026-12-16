@@ -1,0 +1,527 @@
+{
+  "meta": {
+    "title": "Enterprise Application Development Services",
+    "description": "Scalable enterprise application development services. We build secure, cloud-native enterprise web and mobile applications with microservices architecture.",
+    "keywords": [
+      "enterprise application development services",
+      "enterprise application development company",
+      "custom enterprise application development",
+      "enterprise app development services",
+      "enterprise software development",
+      "custom enterprise application development services",
+      "enterprise applications development company",
+      "enterprise web application development"
+    ]
+  },
+  "breadcrumb": "Enterprise Application Development",
+  "form": {
+    "topic": "enterprise application development services",
+    "options": [
+      "Custom Enterprise Web Application",
+      "Enterprise Mobile App (iOS & Android)",
+      "Custom Enterprise Software & ERP / CRM",
+      "Enterprise Portal or Analytics Dashboard",
+      "Cloud Solutions & Legacy App Modernization",
+      "Hire Dedicated Enterprise Application Developers",
+      "Pilot or MVP for Enterprise Product"
+    ]
+  },
+  "hero": {
+    "label": "Custom Enterprise Application Development Services",
+    "title": "Enterprise Application Development Company Building",
+    "highlight": "Scalable, High-Security Web & Mobile Apps",
+    "subtitle": "We engineer custom enterprise application development solutions designed for high concurrency, zero downtime, and deep cloud integration for enterprises and mid-market leaders across the USA, UK, and India."
+  },
+  "intro": {
+    "badge": "Enterprise Solutions",
+    "title": "Custom Enterprise Application Development Built for Scale & Business Impact",
+    "paragraphs": [
+      "Modern enterprises outgrow off-the-shelf tools that impose expensive per-user licensing fees and rigid workflows. Our enterprise application development services are built to engineer high-velocity, secure software tailored precisely around your operational processes, multi-level approvals, and growth targets.",
+      "As a full-cycle enterprise application development company, we take your vision from blueprint to production: cloud-native backend engineering, high-performance web portals, and cross-platform enterprise mobile apps. Every application is built with single sign-on (SSO), role-based access control, bank-grade encryption, and automated CI/CD pipelines right from sprint one.",
+      "Whether you are modernizing a legacy system or launching custom enterprise software solutions across multi-location teams, our dedicated enterprise application developers deliver clean, maintainable architecture with 100% IP ownership. Explore our <ces>custom enterprise software</ces> and <cloudapp>cloud application development</cloudapp> services, review our <work>cloud software development case studies</work>, or <contact>talk to an enterprise architect</contact>."
+    ],
+    "highlightsTitle": "Enterprise-grade guarantees on every project",
+    "highlights": [
+      "100% full IP and source code ownership",
+      "Single sign-on (SSO) and role-based access",
+      "Multi-tenant and auto-scaling cloud architecture",
+      "Seamless integration with ERP, CRM, and legacy tools",
+      "Enterprise-grade audit logs and data encryption",
+      "Automated testing, CI/CD, and zero-downtime releases",
+      "Cross-platform responsive web and mobile apps",
+      "Dedicated senior developers & SLA-backed support"
+    ]
+  },
+  "offerings": {
+    "badge": "Our Services",
+    "title": "Enterprise Application Development Services",
+    "subtitle": "From a single departmental app to an enterprise-wide platform, we design and build applications that scale.",
+    "discuss": "Discuss this project",
+    "learnMore": "Learn more",
+    "items": [
+      {
+        "id": "custom",
+        "title": "Custom Enterprise Application Development",
+        "desc": "Custom enterprise applications designed around your processes, users and compliance needs, from internal tools to mission-critical systems.",
+        "bullets": [
+          "Process-specific applications",
+          "Complex roles and permissions",
+          "Compliance-ready design"
+        ],
+        "href": "/custom-enterprise-software"
+      },
+      {
+        "id": "web",
+        "title": "Enterprise Web Application Development",
+        "desc": "Enterprise web apps that handle large data volumes and many concurrent users, with fast, accessible interfaces.",
+        "bullets": [
+          "Scalable web architecture",
+          "Fast, accessible UI",
+          "Browser-based access anywhere"
+        ],
+        "href": "/web-application-development"
+      },
+      {
+        "id": "mobile",
+        "title": "Enterprise Mobile App Development",
+        "desc": "Secure iOS and Android enterprise mobile apps for employees, field teams, partners and customers.",
+        "bullets": [
+          "Native iOS and Android",
+          "Offline mode and sync",
+          "Device and data security"
+        ],
+        "href": "/mobile-app-development"
+      },
+      {
+        "id": "fieldTeams",
+        "title": "Enterprise Mobility Solutions",
+        "desc": "Mobility apps for sales, service and field workforces: tasks, inspections, approvals, GPS tracking and photo capture on the go.",
+        "bullets": [
+          "Field service and sales apps",
+          "GPS and geofencing",
+          "Device management ready"
+        ]
+      },
+      {
+        "id": "crossPlatform",
+        "title": "Cross-Platform Enterprise Apps",
+        "desc": "Flutter and React Native enterprise apps that share one codebase across iOS, Android and web, reducing cost and time to market.",
+        "bullets": [
+          "One codebase, many platforms",
+          "Native-like performance",
+          "Faster releases"
+        ]
+      },
+      {
+        "id": "saas",
+        "title": "Enterprise Software Product Development",
+        "desc": "Build enterprise SaaS products and platforms for B2B customers, with multi-tenancy, SSO, admin consoles and usage analytics.",
+        "bullets": [
+          "Multi-tenant architecture",
+          "Enterprise SSO",
+          "Usage and billing analytics"
+        ],
+        "href": "/saas-development"
+      },
+      {
+        "id": "portal",
+        "title": "Enterprise Portals & Dashboards",
+        "desc": "Employee, customer, vendor and partner portals plus real-time dashboards that bring information from many systems together.",
+        "bullets": [
+          "Self-service portals",
+          "Real-time dashboards",
+          "Personalised views by role"
+        ]
+      },
+      {
+        "id": "migration",
+        "title": "Legacy Application Modernisation",
+        "desc": "Re-engineer ageing desktop or monolithic applications into modern, cloud-ready web and mobile apps, without disrupting users.",
+        "bullets": [
+          "Monolith to modular",
+          "Desktop to web and mobile",
+          "Phased, zero-downtime migration"
+        ]
+      },
+      {
+        "id": "integrations",
+        "title": "Enterprise Integration & APIs",
+        "desc": "Connect applications with ERP, CRM, HRMS, identity providers and legacy databases through secure APIs and middleware.",
+        "bullets": [
+          "REST and GraphQL APIs",
+          "Middleware and message queues",
+          "Identity and SSO integration"
+        ],
+        "href": "/api-integration"
+      },
+      {
+        "id": "rapid",
+        "title": "Rapid Enterprise App Development",
+        "desc": "Validate ideas quickly with a pilot or MVP in weeks, then scale the proven solution across the organisation.",
+        "bullets": [
+          "Pilots and MVPs",
+          "Fast feedback loops",
+          "Scale what works"
+        ]
+      },
+      {
+        "id": "cloud",
+        "title": "Cloud-Native & Microservices",
+        "desc": "Cloud-native enterprise applications using containers and microservices for resilience, scalability and faster releases.",
+        "bullets": [
+          "Containers and Kubernetes",
+          "Microservices architecture",
+          "Auto-scaling"
+        ],
+        "links": [
+          {
+            "label": "Cloud application development",
+            "href": "/cloud-application-development"
+          },
+          {
+            "label": "Cloud & DevOps",
+            "href": "/cloud-devops"
+          }
+        ]
+      },
+      {
+        "id": "design",
+        "title": "Enterprise App UI/UX Design",
+        "desc": "User research and interface design that make complex enterprise workflows simple, reducing training time and errors.",
+        "bullets": [
+          "User research",
+          "Design systems",
+          "Usability testing"
+        ]
+      }
+    ]
+  },
+  "industries": {
+    "badge": "Industries",
+    "title": "Enterprise Apps Across Industries",
+    "subtitle": "We build enterprise applications that meet the security, compliance and scale needs of each sector.",
+    "items": [
+      {
+        "id": "manufacturing",
+        "title": "Manufacturing",
+        "desc": "Plant operations, quality, maintenance and supply chain apps.",
+        "href": "/manufacturing-software-development"
+      },
+      {
+        "id": "healthcare",
+        "title": "Healthcare",
+        "desc": "Clinical, patient and hospital operations applications.",
+        "href": "/healthcare-software-development"
+      },
+      {
+        "id": "fintech",
+        "title": "BFSI",
+        "desc": "Secure banking, lending and insurance applications.",
+        "href": "/fintech-software-development"
+      },
+      {
+        "id": "logistics",
+        "title": "Logistics",
+        "desc": "Fleet, dispatch, warehouse and driver mobility apps.",
+        "href": "/logistics-software-development"
+      },
+      {
+        "id": "travel",
+        "title": "Travel & Tourism",
+        "desc": "Booking, itinerary and travel operations apps.",
+        "href": "/travel-software-development"
+      },
+      {
+        "id": "retail",
+        "title": "Retail",
+        "desc": "Store operations, dealer and sales force apps.",
+        "href": "/retail-software-development"
+      },
+      {
+        "id": "education",
+        "title": "Education",
+        "desc": "Learning platforms and institution management apps.",
+        "href": "/education-software-development"
+      },
+      {
+        "id": "realEstate",
+        "title": "Real Estate",
+        "desc": "Project, sales and facility management applications.",
+        "href": "/real-estate-software-development"
+      },
+      {
+        "id": "government",
+        "title": "Government",
+        "desc": "Citizen services and internal workflow applications.",
+        "href": "/contact"
+      }
+    ]
+  },
+  "comparison": {
+    "badge": "Low-Code vs Custom",
+    "title": "Low-Code Platforms or Custom Enterprise App Development?",
+    "subtitle": "Low-code enterprise platforms are popular for quick internal apps. Here is how they compare with custom development.",
+    "columns": [
+      {
+        "title": "Low-code platforms",
+        "bestFor": "Fits: simple internal apps and prototypes",
+        "pros": [
+          "Fast for simple forms and workflows",
+          "Citizen developers can contribute"
+        ],
+        "cons": [
+          "Per-user or per-app licensing that grows quickly",
+          "Limits on complex logic, UX and performance",
+          "Vendor lock-in for code and data",
+          "Harder to integrate deeply with legacy systems"
+        ]
+      },
+      {
+        "title": "Custom enterprise app development",
+        "bestFor": "Best for: core, complex or customer-facing apps",
+        "pros": [
+          "No platform licence fees",
+          "Any logic, UX and performance you need",
+          "Deep integration with existing systems",
+          "Full ownership of code and data",
+          "Standard frameworks your team can maintain"
+        ],
+        "cons": [
+          "Requires an experienced engineering team"
+        ]
+      }
+    ],
+    "note": "Already using a low-code platform? We can build custom components, integrations or migrate critical apps to custom code. <contact>Ask an architect</contact>."
+  },
+  "outsourcing": {
+    "badge": "Engagement Models",
+    "title": "Enterprise Application Outsourcing, Your Way",
+    "subtitle": "Flexible models that fit your governance, procurement and in-house capability.",
+    "items": [
+      {
+        "id": "fixed",
+        "title": "Phased Fixed-Scope",
+        "desc": "Clearly scoped phases with milestones, acceptance criteria and sign-offs.",
+        "bestFor": "Budget control"
+      },
+      {
+        "id": "dedicated",
+        "title": "Dedicated Enterprise Team",
+        "desc": "Architects, developers, QA and a delivery manager focused on your applications.",
+        "bestFor": "Long-term programmes"
+      },
+      {
+        "id": "augmentation",
+        "title": "Enterprise App Developers",
+        "desc": "Senior web and mobile developers who join your team and follow your standards.",
+        "bestFor": "Extra capacity"
+      },
+      {
+        "id": "offshore",
+        "title": "Offshore Delivery Centre",
+        "desc": "An offshore enterprise development team with time-zone overlap and enterprise governance.",
+        "bestFor": "Cost-efficient scale"
+      }
+    ],
+    "pointsTitle": "Enterprise-grade delivery",
+    "points": [
+      "Security reviews and NDA before access",
+      "Architecture documentation and code reviews",
+      "Automated testing and CI/CD pipelines",
+      "UAT, performance and security testing",
+      "SLA-backed support and monitoring",
+      "100% IP and source code ownership"
+    ],
+    "note": "Comparing top enterprise app development companies? We are happy to start with a paid discovery or pilot so you can judge us on real work. <contact>Book a discovery call</contact>."
+  },
+  "process": {
+    "badge": "How We Work",
+    "title": "Our Enterprise Application Development Process",
+    "subtitle": "A disciplined, transparent process designed to reduce risk on large projects.",
+    "steps": [
+      {
+        "title": "Discovery & requirements",
+        "desc": "Stakeholder workshops to define users, processes, integrations, security and success measures."
+      },
+      {
+        "title": "Architecture & technology selection",
+        "desc": "We choose frameworks, design the architecture and data model, and plan security and scalability."
+      },
+      {
+        "title": "UX design & prototyping",
+        "desc": "User flows and clickable prototypes validated with real users before development."
+      },
+      {
+        "title": "Agile development",
+        "desc": "Two-week sprints with demos, code reviews and automated tests on every change."
+      },
+      {
+        "title": "Integration & testing",
+        "desc": "Integration with existing systems, plus performance, security and user acceptance testing."
+      },
+      {
+        "title": "Deployment & rollout",
+        "desc": "Cloud or on-premise deployment through CI/CD, with phased rollout and user training."
+      },
+      {
+        "title": "Support & evolution",
+        "desc": "Monitoring, SLA-backed support and new features as your needs grow."
+      }
+    ]
+  },
+  "tech": {
+    "badge": "Technologies",
+    "title": "Frameworks and Technologies for Enterprise Applications",
+    "subtitle": "Proven, well-supported frameworks chosen for performance, security and long-term maintainability.",
+    "groups": [
+      {
+        "title": "Web Frontend",
+        "items": [
+          "React",
+          "Angular",
+          "Vue.js",
+          "Next.js",
+          "TypeScript"
+        ]
+      },
+      {
+        "title": "Backend",
+        "items": [
+          ".NET / C#",
+          "Java / Spring",
+          "Node.js",
+          "Python / Django",
+          "PHP / Laravel, Symfony",
+          "Ruby on Rails"
+        ]
+      },
+      {
+        "title": "Mobile",
+        "items": [
+          "Swift (iOS)",
+          "Kotlin (Android)",
+          "Flutter",
+          "React Native"
+        ]
+      },
+      {
+        "title": "Cloud & DevOps",
+        "items": [
+          "AWS",
+          "Azure",
+          "Google Cloud",
+          "Docker",
+          "Kubernetes",
+          "CI/CD"
+        ]
+      },
+      {
+        "title": "Security & Integration",
+        "items": [
+          "SSO / OAuth",
+          "Role-based access",
+          "API gateway",
+          "Message queues",
+          "Audit logging"
+        ]
+      }
+    ]
+  },
+  "why": {
+    "badge": "Why 360CloudTech",
+    "title": "Why Choose 360CloudTech as Your Enterprise Application Development Company",
+    "subtitle": "Enterprise engineering discipline combined with the speed, responsiveness, and transparency of a dedicated technical partner.",
+    "items": [
+      {
+        "title": "Senior architects",
+        "desc": "Experienced architects design for scale, security and maintainability from day one."
+      },
+      {
+        "title": "Web and mobile in one team",
+        "desc": "Enterprise web apps and mobile apps built together on shared APIs and design systems."
+      },
+      {
+        "title": "Security by design",
+        "desc": "SSO, encryption, audit logs and secure coding practices on every project."
+      },
+      {
+        "title": "Maintainable code",
+        "desc": "Standard frameworks, documentation and tests your IT team can confidently take over."
+      },
+      {
+        "title": "Transparent delivery",
+        "desc": "Sprint demos, shared boards and clear reporting for stakeholders."
+      },
+      {
+        "title": "Long-term support",
+        "desc": "SLA-backed maintenance and continuous improvement after launch."
+      }
+    ]
+  },
+  "faqs": {
+    "badge": "FAQs",
+    "title": "Enterprise Application Development FAQs",
+    "subtitle": "Everything you need to know about our custom enterprise application development services.",
+    "items": [
+      {
+        "q": "What do your enterprise application development services include?",
+        "a": "Our enterprise application development services cover end-to-end delivery: technical discovery, scalable system architecture, UI/UX prototyping, enterprise web and mobile app development, legacy modernization, cloud infrastructure, and 24/7 SLA-backed support."
+      },
+      {
+        "q": "Why choose 360CloudTech as your enterprise application development company?",
+        "a": "We provide senior enterprise architects, dedicated agile teams, transparent two-week sprint demos, 100% full IP ownership, and enterprise-grade security protocols (SSO, audit trails, data encryption) with zero vendor lock-in."
+      },
+      {
+        "q": "How do custom enterprise software solutions differ from off-the-shelf software?",
+        "a": "Off-the-shelf software forces businesses into generic workflows and charges recurring per-user licensing fees. Custom enterprise software solutions are built precisely around your operational requirements, integrate with your existing systems, and scale without per-seat cost penalties."
+      },
+      {
+        "q": "How do you scope and deliver custom enterprise application development?",
+        "a": "Every enterprise project is scoped around functional workflows, security compliance (SSO, SOC-2, HIPAA), integration complexity, and user concurrency. Following an initial technical discovery session, our enterprise architects deliver a detailed architecture blueprint, phased milestone roadmap, and transparent deliverables."
+      },
+      {
+        "q": "Can you modernize our legacy systems and migrate them to custom cloud solutions?",
+        "a": "Yes. Our team specializes in re-architecting legacy monoliths into cloud-native microservices on AWS, Azure, and Google Cloud, ensuring zero downtime and complete data integrity during the migration."
+      },
+      {
+        "q": "How quickly can we start with your enterprise application developers?",
+        "a": "We can onboard dedicated enterprise application developers or assemble a full cross-functional team within 1 to 2 weeks, working in your time zone under strict NDA and enterprise governance."
+      }
+    ]
+  },
+  "related": {
+    "title": "Explore more",
+    "links": [
+      {
+        "label": "Custom enterprise software",
+        "href": "/custom-enterprise-software"
+      },
+      {
+        "label": "Web application development",
+        "href": "/web-application-development"
+      },
+      {
+        "label": "Mobile app development",
+        "href": "/mobile-app-development"
+      },
+      {
+        "label": "Custom software development",
+        "href": "/custom-software-development"
+      },
+      {
+        "label": "CRM software development",
+        "href": "/crm-software-development"
+      },
+      {
+        "label": "Case studies",
+        "href": "/case-studies"
+      }
+    ]
+  },
+  "cta": {
+    "title": "Planning an Enterprise Application?",
+    "subtitle": "Book a free discovery call with a senior architect and get a clear, phased plan for your enterprise web or mobile app.",
+    "primary": "Book a Discovery Call",
+    "secondary": "Send a Message"
+  }
+}

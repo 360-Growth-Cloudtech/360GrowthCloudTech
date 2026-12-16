@@ -1,0 +1,180 @@
+{
+  "nav": {
+    "services": "Services",
+    "work": "Work",
+    "contact": "Contact",
+    "bookCall": "Book a call",
+    "getStarted": "Get started",
+    "bookFreeCall": "Book a Free Call",
+    "sendMessage": "Send a Message",
+    "brandShort": "Cloud Tech",
+    "allServices": "View all services",
+    "servicesMenu": "Services menu",
+    "industries": "Industries",
+    "allIndustries": "View all industries",
+    "industriesMenu": "Industries menu",
+    "about": "About",
+    "brandName": "360CloudTech",
+    "tagline": "Software · Cloud · Growth",
+    "callLabel": "Call or WhatsApp",
+    "getQuote": "Get a Free Quote",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "footer": {
+    "brandName": "360CloudTech",
+    "tagline": "AI-first custom software development company building enterprise web, mobile, SaaS and cloud platforms for businesses across the US, UK, Europe and India with full IP ownership.",
+    "company": "Company",
+    "services": "Services",
+    "resources": "Resources",
+    "links": {
+      "about": "About",
+      "contact": "Contact",
+      "work": "Case Studies",
+      "services": "All Services",
+      "industries": "All Industries"
+    },
+    "scheduleTitle": "Have a project in mind? Let's build it together.",
+    "scheduleDesc": "Tell us what you're building. A senior engineer replies within 2 business hours with next steps and a transparent estimate.",
+    "scheduleMeeting": "Book a Free Call",
+    "sendMessage": "WhatsApp Us",
+    "copyright": "© {year} 360CloudTech. All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Service",
+    "cookies": "Cookies Policy",
+    "industries": "Industries",
+    "contactTitle": "Get in touch",
+    "ctaEyebrow": "Free 30-minute consultation",
+    "emailLabel": "Email",
+    "phoneLabel": "Call",
+    "whatsappLabel": "WhatsApp",
+    "hoursLabel": "Response time",
+    "hours": "Within 2 business hours (24/5 Global Coverage)",
+    "followUs": "Follow us",
+    "backToTop": "Back to top"
+  },
+  "brand": {
+    "full": "360CloudTech",
+    "short": "360CloudTech",
+    "logoAlt": "360CloudTech logo",
+    "tagline": "Digital engineering & growth studio"
+  },
+  "ctas": {
+    "bookFreeStrategyCall": "Book a Free Strategy Call",
+    "viewServices": "View services",
+    "explore": "Explore",
+    "getInTouch": "Get in touch",
+    "sendMessage": "Send a message",
+    "startConversation": "Start a conversation",
+    "contactUs": "Contact us",
+    "letsTalk": "Let's Talk",
+    "bookFreeCall": "Book a Free Call",
+    "requestConsultation": "Request Consultation",
+    "confirmMeeting": "Confirm Meeting",
+    "close": "Close",
+    "seeServicesDetail": "See services in detail",
+    "recentProjects": "Recent projects",
+    "viewServicesLink": "View services",
+    "viewCaseStudies": "View case studies"
+  },
+  "forms": {
+    "sendMessageTitle": "Send us a message",
+    "fullName": "Full Name",
+    "fullNameRequired": "Full Name *",
+    "emailAddress": "Email Address",
+    "emailAddressRequired": "Email Address *",
+    "phoneNumber": "Phone Number",
+    "companyName": "Company Name",
+    "serviceOfInterest": "Service of Interest",
+    "serviceOfInterestRequired": "Service of Interest *",
+    "projectDetails": "Project Details",
+    "message": "Message",
+    "preferredDate": "Preferred Date",
+    "preferredTime": "Preferred Time",
+    "placeholders": {
+      "name": "John Doe",
+      "email": "john@example.com",
+      "company": "Acme Inc",
+      "selectService": "Select a service",
+      "selectTime": "Select a time",
+      "projectDetails": "Tell us about your project...",
+      "scheduleMessage": "Any specific details you want to discuss?"
+    },
+    "services": {
+      "software": "Custom Software",
+      "crm": "CRM Tools",
+      "marketing": "Digital Marketing",
+      "cloud": "Cloud Infrastructure",
+      "ecommerce": "E-commerce",
+      "other": "Other",
+      "otherFullSuite": "Other / Full Suite"
+    },
+    "timeSlots": {
+      "morning": "Morning (9am-12pm)",
+      "afternoon": "Afternoon (12pm-4pm)",
+      "evening": "Evening (4pm-7pm)"
+    },
+    "validation": {
+      "nameRequired": "Name is required",
+      "invalidEmail": "Invalid email address",
+      "phoneRequired": "Phone number is required",
+      "selectService": "Please select a service",
+      "messageMinLength": "Message must be at least 10 characters"
+    },
+    "sending": "Sending...",
+    "submitting": "Submitting..."
+  },
+  "scheduleMeeting": {
+    "title": "Schedule a Meeting",
+    "description": "Fill out the details below to schedule a time to discuss your project.",
+    "successTitle": "Request received!",
+    "successDescription": "Thank you for reaching out. We've received your request and will get back to you shortly — typically within 2 business hours. A confirmation email has been sent to your inbox.",
+    "genericError": "Something went wrong. Please try again."
+  },
+  "toasts": {
+    "messageSentTitle": "Message sent!",
+    "messageSentDescription": "Thank you for reaching out. We'll get back to you shortly — typically within 2 business hours.",
+    "messageFailedTitle": "Could not send message"
+  },
+  "social": {
+    "linkedin": "LinkedIn",
+    "clutch": "Clutch",
+    "google": "Google Business",
+    "followUs": "Follow Us"
+  },
+  "heroAnnotation": "Schedule a free call now",
+  "whatsapp": {
+    "chatLabel": "Chat with us on WhatsApp"
+  },
+  "notFound": {
+    "title": "404 Page Not Found",
+    "description": "The page you're looking for doesn't exist or has been moved.",
+    "backHome": "Back to home"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "about": "About",
+    "services": "Services",
+    "contact": "Contact",
+    "industries": "Industries",
+    "caseStudies": "Case Studies"
+  },
+  "topbar": {
+    "studio": "US & Global Engineering Partner",
+    "reply": "US (EST/PST) Timezone Overlap · 2h Response",
+    "whatsapp": "WhatsApp us"
+  },
+  "serviceForm": {
+    "title": "Get a free project estimate",
+    "namePlaceholder": "Your name",
+    "phonePlaceholder": "Phone number",
+    "emailPlaceholder": "Work email",
+    "requirementPlaceholder": "What do you need?",
+    "otherOption": "Something else",
+    "submit": "Send on WhatsApp",
+    "trustLine": "Opens WhatsApp with your details · Reply within 2 business hours · No obligation",
+    "missingFields": "Please add your name, phone, email and requirement.",
+    "success": "WhatsApp opened with your details. Just press send!",
+     "whatsappMessage": "Hello 360CloudTech team, I visited your website and would like to discuss a project requirement for {topic}.\n\nName: {name}\nEmail: {email}\nPhone: {phone}\nRequirement: {service}\n\nCould we connect?"
+  }
+}
