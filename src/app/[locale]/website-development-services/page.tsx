@@ -25,19 +25,6 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description: t("meta.description"),
     path: PATH,
     locale: locale as Locale,
-    keywords: [
-      "website development services",
-      "custom website development company",
-      "web development services USA",
-      "website development services India",
-      "Next.js web development company",
-      "headless CMS website development",
-      "enterprise web development agency",
-      "offshore web development services",
-      "full stack web application development",
-      "responsive business website design",
-      "SEO friendly website development",
-    ],
   });
 }
 

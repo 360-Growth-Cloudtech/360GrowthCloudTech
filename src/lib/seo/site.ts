@@ -20,24 +20,6 @@ export const SITE_ALTERNATE_NAMES = [
 export const SITE_DESCRIPTION =
   "360CloudTech is an enterprise custom software development company serving businesses across the USA, UK, and India. We engineer scalable web, mobile, SaaS, and cloud platforms with 100% IP ownership.";
 
-export const SITE_KEYWORDS = [
-  "custom software development company",
-  "custom software development services",
-  "enterprise application development services",
-  "custom enterprise software development",
-  "web application development services",
-  "mobile app development company",
-  "SaaS development company",
-  "custom CRM development services",
-  "cloud consulting and DevOps services",
-  "custom AI software development",
-  "software development outsourcing to India",
-  "software development company UK",
-  "custom software development company USA",
-  "dedicated software development teams",
-  "legacy application modernization",
-];
-
 /** Generated 1200×630 share image (see src/app/og.png/route.tsx). */
 export const DEFAULT_OG_IMAGE = "/og.png";
 
@@ -119,8 +101,16 @@ export function getSitemapPaths(): string[] {
 /** Stable baseline content revision date for non-case-study pages */
 const BASELINE_CONTENT_DATE = new Date("2026-11-05T00:00:00Z");
 
+/** Pages whose copy changed after the baseline; bump the date when a page is rewritten. */
+const PATH_CONTENT_DATES: Record<string, string> = {
+  "/cloud-application-development": "2026-12-16T00:00:00Z",
+  "/software-development": "2026-12-17T00:00:00Z",
+  "/api-integration": "2026-12-17T00:00:00Z",
+};
+
 /** Last meaningful content change per path, for sitemap `lastmod`. */
 export function getPathLastModified(path: string): Date {
+  if (PATH_CONTENT_DATES[path]) return new Date(PATH_CONTENT_DATES[path]);
   if (path.startsWith("/case-studies/")) {
     const published = getCaseStudyPublishedAt(path.split("/").pop() ?? "");
     if (published) return new Date(published);

@@ -42,7 +42,14 @@ type Offering = {
   href?: string;
   /** Several labelled links instead of one "Learn more" (e.g. a card spanning two service pages). */
   links?: { label: string; href: string }[];
+  /** Descriptive anchor for the card's link, instead of the shared "Learn more". */
+  linkLabel?: string;
+  /** Label for the card's consultation button when it has no page to link to. */
+  cta?: string;
 };
+type ProcessStep = { title: string; desc: string; deliverable?: string };
+type TableCopy = { caption?: string; headers: string[]; rows: string[][] };
+type InfoCopy = { title: string; desc: string };
 type CaseStudyCard = { slug: string; category: string; title: string; desc: string };
 
 /** Default order of the sections between the intro and the FAQs; a page can override it with `layout`. */
@@ -299,6 +306,9 @@ const inlineLinks = {
   webapp: (chunks: ReactNode) => <Link href="/web-application-development" className={linkClass}>{chunks}</Link>,
   eads: (chunks: ReactNode) => <Link href="/enterprise-application-development" className={linkClass}>{chunks}</Link>,
   cloudapp: (chunks: ReactNode) => <Link href="/cloud-application-development" className={linkClass}>{chunks}</Link>,
+  mobile: (chunks: ReactNode) => <Link href="/mobile-app-development" className={linkClass}>{chunks}</Link>,
+  ai: (chunks: ReactNode) => <Link href="/ai-automation" className={linkClass}>{chunks}</Link>,
+  devops: (chunks: ReactNode) => <Link href="/cloud-devops" className={linkClass}>{chunks}</Link>,
   complaint: (chunks: ReactNode) => (
     <Link href="/online-complaint-management-system" className={linkClass}>{chunks}</Link>
   ),
@@ -318,8 +328,54 @@ function SectionIntro({ badge, title, subtitle }: { badge: string; title: string
   );
 }
 
+/** Simple comparison table: first column is the row label, styled as a row header. */
+function ComparisonTable({ caption, headers, rows }: TableCopy) {
+  return (
+    <div className="mx-auto max-w-5xl overflow-x-auto rounded-2xl border border-border/80 bg-white shadow-sm">
+      <table className="w-full min-w-[640px] border-collapse text-left text-sm">
+        {caption && <caption className="sr-only">{caption}</caption>}
+        <thead>
+          <tr className="bg-slate-50">
+            {headers.map((h, i) => (
+              <th key={h} scope="col" className={`border-b border-border/80 px-5 py-4 font-bold ${i === 0 ? "text-muted-foreground" : "text-foreground"}`}>
+                {h}
+              </th>
+            ))}
+          </tr>
+        </thead>
+        <tbody>
+          {rows.map((row) => (
+            <tr key={row[0]} className="border-b border-border/60 last:border-0">
+              <th scope="row" className="px-5 py-4 font-semibold text-foreground">{row[0]}</th>
+              {row.slice(1).map((cell, i) => (
+                <td key={i} className="px-5 py-4 leading-relaxed text-slate-600">{cell}</td>
+              ))}
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  );
+}
+
 /* ── Hero quote form: opens WhatsApp with the details prefilled ────────── */
-export function QuoteForm({ ns, topic, services, leadSource }: { ns: string; topic: string; services: string[]; leadSource: string }) {
+export function QuoteForm({
+  ns,
+  topic,
+  services,
+  leadSource,
+  submitLabel,
+  whatsappLabel,
+}: {
+  ns: string;
+  topic: string;
+  services: string[];
+  leadSource: string;
+  /** Page-specific label for the submit button (defaults to the shared one). */
+  submitLabel?: string;
+  /** Shows a secondary "chat on WhatsApp" link under the form. */
+  whatsappLabel?: string;
+}) {
   const t = useTranslations("common.serviceForm");
   const tPage = useTranslations(ns);
   const empty = { name: "", phone: "", email: "", service: "" };
@@ -408,13 +464,26 @@ export function QuoteForm({ ns, topic, services, leadSource }: { ns: string; top
           className="inline-flex items-center justify-center gap-2 rounded-2xl bg-[#25D366] px-7 py-3.5 text-[0.95rem] font-bold text-white shadow-lg shadow-emerald-600/30 transition-all hover:-translate-y-0.5 hover:bg-[#1ebe5a] hover:shadow-xl sm:col-span-2 lg:col-span-1"
         >
           <FaWhatsapp size={19} />
-          {t("submit")}
+          {submitLabel ?? t("submit")}
         </button>
       </form>
       <p className="mt-4 flex items-center justify-center gap-1.5 text-xs text-slate-500">
         <Lock size={12} />
         {tPage.has("form.trustLine") ? tPage("form.trustLine") : t("trustLine")}
       </p>
+      {whatsappLabel && (
+        <div className="mt-4 flex justify-center">
+          <a
+            href={CONTACT_WHATSAPP_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 rounded-full border border-emerald-300 bg-emerald-50 px-4 py-1.5 text-xs font-bold text-emerald-800 shadow-sm transition-all hover:border-[#25D366] hover:bg-[#25D366] hover:text-white"
+          >
+            <FaWhatsapp size={14} />
+            {whatsappLabel}
+          </a>
+        </div>
+      )}
     </>
   );
 }
@@ -456,7 +525,7 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
   const [openFaq, setOpenFaq] = useState<number | null>(0);
 
   const offerings = t.raw("offerings.items") as Offering[];
-  const steps = t.raw("process.steps") as { title: string; desc: string }[];
+  const steps = t.raw("process.steps") as ProcessStep[];
   const whyItems = t.raw("why.items") as { title: string; desc: string }[];
   const faqs = t.raw("faqs.items") as { q: string; a: string }[];
   const related = t.raw("related.links") as { label: string; href: string }[];
@@ -497,7 +566,7 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
                       </div>
                     ) : item.href ? (
                       <Link href={item.href} className="mt-auto inline-flex items-center gap-1 text-sm font-bold text-primary transition-all hover:gap-2">
-                        {t("offerings.learnMore")} <ArrowRight size={14} />
+                        {item.linkLabel ?? t("offerings.learnMore")} <ArrowRight size={14} />
                       </Link>
                     ) : (
                       <button
@@ -505,7 +574,7 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
                         onClick={() => setOpen(true)}
                         className="mt-auto inline-flex items-center gap-1 text-left text-sm font-bold text-primary transition-all hover:gap-2"
                       >
-                        {t("offerings.discuss")} <ArrowRight size={14} />
+                        {item.cta ?? t("offerings.discuss")} <ArrowRight size={14} />
                       </button>
                     )}
                   </article>
@@ -513,6 +582,12 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
               );
             })}
           </div>
+          {t.has("offerings.cta") && (
+            <Reveal className="mx-auto mt-12 flex max-w-3xl flex-col items-center gap-4 text-center">
+              <p className="text-sm leading-relaxed text-slate-600 sm:text-base">{t("offerings.cta.text")}</p>
+              <button type="button" onClick={() => setOpen(true)} className="btn-primary">{t("offerings.cta.button")}</button>
+            </Reveal>
+          )}
         </div>
       </section>
       ),
@@ -530,6 +605,11 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
         <section className="border-t border-border/60 bg-slate-50 py-24">
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <SectionIntro badge={t("comparison.badge")} title={t("comparison.title")} subtitle={t("comparison.subtitle")} />
+            {t.has("comparison.table") ? (
+              <Reveal>
+                <ComparisonTable {...(t.raw("comparison.table") as TableCopy)} />
+              </Reveal>
+            ) : (
             <div className="mx-auto grid max-w-5xl grid-cols-1 gap-5 md:grid-cols-2">
               {(t.raw("comparison.columns") as { title: string; bestFor: string; pros: string[]; cons: string[] }[]).map((col, i) => (
                 <Reveal key={col.title} delay={i * 0.08} className="h-full">
@@ -554,6 +634,7 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
                 </Reveal>
               ))}
             </div>
+            )}
             <Reveal className="mx-auto mt-8 max-w-3xl text-center">
               <p className="text-sm leading-relaxed text-slate-600">{t.rich("comparison.note", inlineLinks)}</p>
             </Reveal>
@@ -580,6 +661,22 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
                 );
               })}
             </div>
+            {t.has("outsourcing.table") && (
+              <Reveal className="mb-10">
+                <h3 className="mb-5 text-center text-xl font-bold text-foreground sm:text-2xl">{t("outsourcing.table.title")}</h3>
+                <ComparisonTable {...(t.raw("outsourcing.table") as TableCopy)} />
+              </Reveal>
+            )}
+            {t.has("outsourcing.location") && (
+              <Reveal className="mx-auto mb-10 max-w-4xl rounded-2xl border border-border/80 bg-white p-7 text-left">
+                <h3 className="mb-3 text-lg font-bold text-foreground">{t("outsourcing.location.title")}</h3>
+                <div className="space-y-3 text-sm leading-relaxed text-slate-600">
+                  {(t.raw("outsourcing.location.paragraphs") as string[]).map((_, i) => (
+                    <p key={i}>{t.rich(`outsourcing.location.paragraphs.${i}`, inlineLinks)}</p>
+                  ))}
+                </div>
+              </Reveal>
+            )}
             <Reveal className="mx-auto max-w-6xl">
               <div className="grid grid-cols-1 gap-8 rounded-3xl bg-foreground p-8 text-white sm:p-10 lg:grid-cols-12">
                 <div className="text-left lg:col-span-7">
@@ -618,11 +715,23 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
                   <div>
                     <h3 className="mb-1.5 text-base font-bold text-foreground sm:text-lg">{step.title}</h3>
                     <p className="text-sm leading-relaxed text-muted-foreground">{step.desc}</p>
+                    {step.deliverable && (
+                      <p className="mt-2 text-sm text-foreground/85">
+                        <span className="font-semibold text-primary">{t("process.deliverableLabel")}</span> {step.deliverable}
+                      </p>
+                    )}
                   </div>
                 </li>
               </Reveal>
             ))}
           </ol>
+          {t.has("process.cta") && (
+            <Reveal className="mt-10 text-center">
+              <Magnetic strength={10}>
+                <button type="button" onClick={() => setOpen(true)} className="btn-primary">{t("process.cta")}</button>
+              </Magnetic>
+            </Reveal>
+          )}
         </div>
       </section>
       ),
@@ -632,10 +741,11 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
           <div className="container mx-auto px-4 sm:px-6 lg:px-8">
             <SectionIntro badge={t("tech.badge")} title={t("tech.title")} subtitle={t("tech.subtitle")} />
             <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-5">
-              {(t.raw("tech.groups") as { title: string; items: string[] }[]).map((g) => (
+              {(t.raw("tech.groups") as { title: string; desc?: string; items: string[] }[]).map((g) => (
                 <Reveal key={g.title} className="h-full">
                   <div className="h-full rounded-2xl border border-border/80 bg-white p-6 text-left">
                     <h3 className="mb-4 text-sm font-bold uppercase tracking-wider text-primary">{g.title}</h3>
+                    {g.desc && <p className="mb-4 text-sm leading-relaxed text-muted-foreground">{g.desc}</p>}
                     <ul className="flex flex-wrap gap-2">
                       {g.items.map((item) => (
                         <li key={item} className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-700">{item}</li>
@@ -729,6 +839,36 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
   };
   const order = t.has("layout") ? (t.raw("layout") as string[]) : DEFAULT_ORDER;
 
+  /** Any other `layout` key renders as a card section: badge, title, subtitle, items, optional note and CTA. */
+  const infoSection = (key: string, i: number) => (
+    <section className={`border-t border-border/60 py-24 ${i % 2 ? "bg-white" : "bg-slate-50"}`}>
+      <div className="container mx-auto px-4 sm:px-6 lg:px-8">
+        <SectionIntro badge={t(`${key}.badge`)} title={t(`${key}.title`)} subtitle={t.has(`${key}.subtitle`) ? t(`${key}.subtitle`) : undefined} />
+        <div className="mx-auto grid max-w-6xl grid-cols-1 gap-5 md:grid-cols-2 lg:grid-cols-3">
+          {(t.raw(`${key}.items`) as InfoCopy[]).map((item, idx) => (
+            <Reveal key={item.title} delay={(idx % 3) * 0.06} duration={0.5} className="h-full">
+              <div className={`h-full rounded-2xl border border-border/80 p-7 text-left ${i % 2 ? "bg-slate-50" : "bg-white"}`}>
+                <span className="mb-4 flex h-10 w-10 items-center justify-center rounded-xl bg-primary/10 text-primary">
+                  <Check size={20} />
+                </span>
+                <h3 className="mb-2 text-base font-bold text-foreground sm:text-lg">{item.title}</h3>
+                <p className="text-sm leading-relaxed text-muted-foreground">{item.desc}</p>
+              </div>
+            </Reveal>
+          ))}
+        </div>
+        {(t.has(`${key}.note`) || t.has(`${key}.cta`)) && (
+          <Reveal className="mx-auto mt-10 flex max-w-3xl flex-col items-center gap-5 text-center">
+            {t.has(`${key}.note`) && <p className="text-sm leading-relaxed text-slate-600">{t.rich(`${key}.note`, inlineLinks)}</p>}
+            {t.has(`${key}.cta`) && (
+              <button type="button" onClick={() => setOpen(true)} className="btn-primary">{t(`${key}.cta`)}</button>
+            )}
+          </Reveal>
+        )}
+      </div>
+    </section>
+  );
+
   return (
     <div data-testid={`${ns}-page`} className="overflow-x-hidden">
       <PageHero
@@ -744,6 +884,8 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
           // Pages can list their own requirement choices; otherwise offer the services on the page.
           services={t.has("form.options") ? (t.raw("form.options") as string[]) : offerings.map((o) => o.title)}
           leadSource={leadSource}
+          submitLabel={t.has("form.submit") ? t("form.submit") : undefined}
+          whatsappLabel={t.has("form.whatsapp") ? t("form.whatsapp") : undefined}
         />
       </PageHero>
 
@@ -797,8 +939,8 @@ export default function ServiceLanding({ ns, leadSource }: ServiceLandingProps) 
         </div>
       </section>
 
-      {order.map((key) => (
-        <Fragment key={key}>{sections[key]}</Fragment>
+      {order.map((key, i) => (
+        <Fragment key={key}>{key in sections ? sections[key] : t.has(key) && infoSection(key, i)}</Fragment>
       ))}
 
       {/* ── FAQs (answers stay in the DOM for crawlers) ───────────────── */}

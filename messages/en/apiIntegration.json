@@ -1,460 +1,524 @@
 {
   "meta": {
-    "title": "API Integration Services",
-    "description": "API integration services: connect payment, shipping, ERP, CRM, healthcare, travel and messaging systems with secure REST and third-party API integrations."
+    "title": "API Integration Services | Book a Free Integration Call",
+    "absoluteTitle": true,
+    "serviceName": "API Integration Services",
+    "description": "Connect payment, CRM, ERP and shipping systems with secure, monitored API integrations. End manual data entry. Get a free integration plan today."
+  },
+  "breadcrumbParent": {
+    "label": "Services",
+    "href": "/services"
   },
   "breadcrumb": "API Integration",
+  "layout": ["offerings", "industries", "comparison", "reliability", "security", "process", "tech", "caseStudies", "why"],
   "form": {
     "topic": "API integration",
+    "submit": "Get a Free Project Estimate",
+    "whatsapp": "Send us your list of systems on WhatsApp",
     "options": [
       "Payment gateway integration",
-      "Shipping / courier API integration",
+      "CRM integration (Salesforce, HubSpot, Zoho)",
       "ERP or accounting integration",
-      "CRM integration",
-      "Messaging, SMS or chat API",
-      "Healthcare (EHR/EMR) integration",
-      "Travel or booking API",
-      "Build a custom API"
+      "Shipping / courier API integration",
+      "Messaging, SMS or WhatsApp API",
+      "Legacy or on-premise system integration",
+      "Build a custom API",
+      "Fix or monitor existing integrations"
     ]
   },
   "hero": {
     "label": "API & System Integration",
-    "title": "API Integration Services That",
-    "highlight": "Connect All Your Systems",
-    "subtitle": "We connect your website, apps, ERP, CRM, payments, shipping and third-party platforms through secure APIs, so data flows automatically and your team stops copying it by hand."
+    "title": "API Integration Services That Connect",
+    "highlight": "Every System Your Business Runs On",
+    "subtitle": "Payments, CRM, ERP, accounting and shipping tools sharing data automatically, so your team stops re-typing it and every record stays in step."
   },
   "intro": {
-    "badge": "What Is API Integration?",
-    "title": "One Connected Business Instead of Disconnected Tools",
+    "badge": "Why Integrate",
+    "title": "API Integration Services That Stop Manual Data Entry",
     "paragraphs": [
-      "Most businesses run on many separate systems: a website or online store, an accounting or ERP system, a CRM, payment gateways, courier partners, messaging tools and industry software. When they do not talk to each other, staff re-enter orders, invoices and customer details again and again, and mistakes and delays creep in.",
-      "API integration connects these systems so data moves between them automatically and in real time. An order on your website can create an invoice in accounting, book a courier pickup, update stock and send the customer a message, all without anyone touching it. We design, build and maintain these integrations, using REST, SOAP, GraphQL and webhooks, with proper security, error handling and monitoring.",
-      "We also build custom APIs for your own software, so partners, mobile apps and other systems can connect to it safely. Whether you need one third-party API integration or an integration layer across your whole business, see our <ces>enterprise software</ces> work or <contact>tell us which systems you want to connect</contact>."
+      "Staff copy orders from the store into accounting, paste leads from forms into the CRM and email tracking numbers by hand. Figures drift apart between systems, and customers wait while someone catches up. Our API integration services replace that copying with secure connections that move data the moment it changes.",
+      "We map which records should flow where, connect the systems through their APIs and add monitoring, so a failed sync raises an alert instead of going unnoticed. When a tool has no usable API, we build one, often as part of <ces>custom enterprise software</ces> or <cloudapp>cloud application development</cloudapp> projects. <contact>Tell us which systems you want to connect</contact>."
     ],
-    "highlightsTitle": "What API integration gives you",
+    "highlightsTitle": "What changes once your systems are connected",
     "highlights": [
-      "No more manual data entry",
-      "Real-time sync between systems",
-      "Fewer errors and missed orders",
-      "Faster order-to-cash process",
-      "One view of customers and stock",
-      "Automated workflows across tools",
-      "Secure, monitored connections",
-      "Easy to add new tools later"
+      "Orders, invoices and contacts entered once",
+      "Stock and prices match across channels",
+      "Customers get updates without staff action",
+      "Failed syncs trigger an alert and retry",
+      "Every connection is documented",
+      "New tools can be added to the same layer"
     ]
   },
   "offerings": {
     "badge": "Our Services",
-    "title": "API Integration Services We Offer",
-    "subtitle": "We integrate the systems businesses rely on most, and build custom APIs when an off-the-shelf connector does not exist.",
+    "title": "API Integration Services for the Platforms You Already Use",
+    "subtitle": "We integrate with platforms such as Stripe, Salesforce, QuickBooks, Shopify and Twilio, and build custom APIs when no ready connector exists.",
     "discuss": "Discuss this integration",
     "learnMore": "Learn more",
+    "cta": {
+      "text": "List the tools you use today and the data you retype most often. We will reply with a free integration plan showing which connections to build first.",
+      "button": "Get My Free Integration Plan"
+    },
     "items": [
       {
         "id": "integrations",
-        "title": "Third-Party API Integration",
-        "desc": "Connect your website, app or software with external platforms and services using their APIs, reliably and securely.",
+        "title": "Third-Party API Integration That Links Any Two Systems",
+        "desc": "Connect your website, app or internal software to external services through their published APIs.",
         "bullets": [
-          "REST, SOAP and GraphQL",
-          "Webhooks and callbacks",
-          "Authentication and rate limits"
-        ]
+          "REST, SOAP and GraphQL APIs",
+          "Webhooks for instant updates",
+          "OAuth 2.0 and API key authentication"
+        ],
+        "cta": "Scope My Third-Party Integration"
       },
       {
         "id": "payments",
-        "title": "Payment Gateway Integration",
-        "desc": "Accept cards, UPI, wallets and bank transfers in your website or app, with refunds, subscriptions and reconciliation.",
+        "title": "Payment Gateway Integration That Reconciles Itself",
+        "desc": "We integrate with platforms such as Stripe, PayPal and Razorpay for one-off, recurring and refunded payments.",
         "bullets": [
-          "Cards, UPI and wallets",
-          "Subscriptions and refunds",
-          "Payment reconciliation"
-        ]
-      },
-      {
-        "id": "logistics",
-        "title": "Shipping & Courier API Integration",
-        "desc": "Automate shipping with courier and logistics APIs: rates, labels, pickups, tracking and delivery updates for every order.",
-        "bullets": [
-          "Rate comparison and labels",
-          "Pickup booking",
-          "Live tracking updates"
-        ]
-      },
-      {
-        "id": "erp",
-        "title": "ERP & Accounting Integration",
-        "desc": "Sync orders, invoices, payments, stock and customers between your website, apps and ERP or accounting software.",
-        "bullets": [
-          "Invoices and payments",
-          "Stock and price sync",
-          "GST and tax data"
+          "Cards, wallets, UPI and bank transfers",
+          "Subscriptions, refunds and disputes",
+          "Payments matched to invoices automatically"
         ],
-        "href": "/custom-enterprise-software"
+        "cta": "Plan My Payment Integration"
       },
       {
         "id": "crm",
-        "title": "CRM Integration",
-        "desc": "Send website and app leads straight into your CRM, keep customer records in sync and trigger follow-ups automatically.",
+        "title": "CRM Integration That Puts Every Lead in One Place",
+        "desc": "We integrate with platforms such as Salesforce, HubSpot and Zoho CRM, syncing contacts and deals both ways.",
         "bullets": [
-          "Lead capture to CRM",
-          "Two-way contact sync",
-          "Automated follow-ups"
+          "Web and ad leads created in the CRM",
+          "Two-way contact and deal sync",
+          "Follow-ups triggered by customer actions"
         ],
-        "href": "/crm-software-development"
+        "href": "/crm-software-development",
+        "linkLabel": "Explore CRM software development"
+      },
+      {
+        "id": "erp",
+        "title": "ERP and Accounting Integration That Closes the Books Faster",
+        "desc": "We integrate with platforms such as QuickBooks, Xero and Tally, plus custom ERPs, for invoices, payments and stock.",
+        "bullets": [
+          "Invoices raised from online orders",
+          "Payments and refunds posted automatically",
+          "GST, VAT and sales tax fields mapped"
+        ],
+        "href": "/custom-enterprise-software",
+        "linkLabel": "See custom enterprise software"
+      },
+      {
+        "id": "logistics",
+        "title": "Shipping API Integration That Books Couriers for You",
+        "desc": "We integrate with platforms such as Shiprocket, FedEx and UPS for rates, labels, pickups and tracking.",
+        "bullets": [
+          "Live rate comparison at checkout",
+          "Labels and pickups created per order",
+          "Tracking updates sent to customers"
+        ],
+        "cta": "Automate My Shipping"
       },
       {
         "id": "ecommerce",
-        "title": "Ecommerce & Marketplace Integration",
-        "desc": "Connect your online store with marketplaces, POS, inventory, dropshipping and fulfilment partners from one place.",
+        "title": "E-commerce Integration That Keeps Stock in Sync",
+        "desc": "We integrate with platforms such as Shopify, plus marketplaces, POS and fulfilment partners.",
         "bullets": [
-          "Marketplace order sync",
-          "POS and inventory sync",
-          "Dropshipping and 3PL"
+          "Orders pulled from every sales channel",
+          "Stock and prices pushed to each channel",
+          "Fulfilment and 3PL status updates"
         ],
-        "href": "/ecommerce-software-development"
+        "href": "/ecommerce-software-development",
+        "linkLabel": "See e-commerce software development"
       },
       {
         "id": "communication",
-        "title": "Messaging, SMS & Telephony APIs",
-        "desc": "Send order updates, OTPs, reminders and campaigns by SMS, email and chat apps, and connect cloud telephony and IVR to your systems.",
+        "title": "Messaging API Integration That Updates Customers Automatically",
+        "desc": "We integrate with platforms such as Twilio and the WhatsApp Business API for messages, OTPs and calls.",
         "bullets": [
-          "SMS, email and chat messaging",
-          "OTP and notifications",
-          "Cloud telephony and IVR"
-        ]
+          "Order and appointment notifications",
+          "OTP and two-factor verification",
+          "IVR and call routing into your systems"
+        ],
+        "cta": "Set Up Customer Notifications"
       },
       {
         "id": "healthcare",
-        "title": "Healthcare API Integration",
-        "desc": "EHR and EMR integration, lab and pharmacy systems and telehealth connections, built with patient data security in mind.",
+        "title": "Healthcare API Integration With Patient Privacy Built In",
+        "desc": "Connect EHR and EMR systems, labs, pharmacies and telehealth tools using standards such as HL7 and FHIR.",
         "bullets": [
-          "EHR / EMR integration",
-          "Lab and pharmacy systems",
-          "Secure patient data exchange"
+          "EHR and EMR data exchange",
+          "Lab orders and results",
+          "Access logs for every patient record"
         ],
-        "href": "/healthcare-software-development"
+        "href": "/healthcare-software-development",
+        "linkLabel": "Explore healthcare software development"
       },
       {
         "id": "travel",
-        "title": "Travel & Booking API Integration",
-        "desc": "Flight, hotel, tour and channel manager API integrations for travel agencies, OTAs and hospitality businesses.",
+        "title": "Travel API Integration That Shows Live Availability",
+        "desc": "Connect flight, hotel, activity and channel manager APIs to your booking site or travel CRM.",
         "bullets": [
-          "Flight and hotel APIs",
-          "Channel manager sync",
-          "Booking and payments"
+          "Live fares and room availability",
+          "Channel manager rate sync",
+          "Bookings and payments in one flow"
         ],
-        "href": "/travel-software-development"
+        "href": "/travel-software-development",
+        "linkLabel": "See travel software development"
       },
       {
         "id": "ai",
-        "title": "AI & Chatbot API Integration",
-        "desc": "Add AI capabilities to your products and workflows by integrating large language model, chatbot and AI service APIs.",
+        "title": "AI API Integration That Adds Smart Features Quickly",
+        "desc": "Add language model and AI service APIs to your products and internal workflows.",
         "bullets": [
-          "AI chat assistants",
-          "Document and text processing",
-          "Smart automation"
+          "Chat assistants on your own data",
+          "Document reading and data extraction",
+          "Workflow automation triggered by AI"
         ],
-        "href": "/ai-automation"
+        "href": "/ai-automation",
+        "linkLabel": "Explore AI and automation"
       },
       {
         "id": "backend",
-        "title": "Custom API Development",
-        "desc": "Design and build secure, well-documented APIs for your software, so mobile apps, partners and other systems can connect to it.",
+        "title": "Custom API Development So Partners Can Connect to You",
+        "desc": "API development and integration for your own software, so apps, partners and customers can use it safely.",
         "bullets": [
-          "REST and GraphQL APIs",
-          "API documentation",
-          "Versioning and security"
-        ]
+          "REST or GraphQL with versioning",
+          "OpenAPI documentation and sandbox",
+          "Keys, scopes and rate limits per client"
+        ],
+        "cta": "Design My Custom API"
       },
       {
         "id": "custom",
-        "title": "Integration Automation & Middleware",
-        "desc": "An integration layer that orchestrates data between many systems, with queues, retries, monitoring and alerts.",
+        "title": "Middleware and iPaaS Integration for Many Systems at Once",
+        "desc": "A central integration layer, custom-built or on an iPaaS, that routes data between all your tools.",
         "bullets": [
-          "Middleware and API gateway",
-          "Queues and retries",
-          "Monitoring and alerts"
-        ]
+          "Message queues and scheduled jobs",
+          "Data mapping and transformation",
+          "One dashboard for every connection"
+        ],
+        "cta": "Map My Integration Layer"
       }
     ]
   },
   "industries": {
     "badge": "Industries",
-    "title": "API Integrations for Every Industry",
-    "subtitle": "Every industry has its own core systems. We connect them.",
+    "title": "System Integration Services Shaped Around Your Industry",
+    "subtitle": "Each sector runs on its own core platforms. Here is what we typically connect in each one.",
     "items": [
       {
         "id": "retail",
-        "title": "Ecommerce & Retail",
-        "desc": "Store, marketplace, POS, payment, shipping and inventory integrations.",
-        "href": "/ecommerce-software-development"
+        "title": "Retail Integrations That Match Stores and Online Stock",
+        "desc": "We connect POS, e-commerce, loyalty and accounting systems. Stock levels and prices update everywhere when a sale happens in one place.",
+        "href": "/retail-software-development"
       },
       {
         "id": "logistics",
-        "title": "Logistics & 3PL",
-        "desc": "Courier, warehouse, fleet and tracking integrations for shippers and 3PLs.",
+        "title": "Logistics Integrations That Track Every Shipment",
+        "desc": "We link courier, warehouse and fleet systems to your order platform. Customers and staff see the same tracking status without phone calls.",
         "href": "/logistics-software-development"
       },
       {
         "id": "healthcare",
-        "title": "Healthcare",
-        "desc": "EHR, EMR, lab, pharmacy and telehealth integrations.",
+        "title": "Healthcare Integrations That Share Records Securely",
+        "desc": "We connect EHR, lab, pharmacy and telehealth systems. Every exchange of patient data is encrypted and logged.",
         "href": "/healthcare-software-development"
       },
       {
         "id": "travel",
-        "title": "Travel & Hospitality",
-        "desc": "Flight, hotel, tour, OTA and channel manager integrations.",
+        "title": "Travel Integrations That Keep Fares and Rooms Current",
+        "desc": "We plug flight, hotel and tour APIs into booking sites and travel CRMs. Agents quote from live availability instead of outdated spreadsheets.",
         "href": "/travel-software-development"
       },
       {
         "id": "fintech",
-        "title": "Finance & Fintech",
-        "desc": "Payments, banking, credit check and accounting integrations.",
+        "title": "Fintech Integrations With a Full Audit Trail",
+        "desc": "We connect payment, banking, credit check and accounting APIs. Every transaction is recorded so reconciliation and audits are straightforward.",
         "href": "/fintech-software-development"
       },
       {
         "id": "restaurant",
-        "title": "Restaurants & Food",
-        "desc": "POS, online ordering and food delivery platform integrations.",
-        "href": "/contact"
+        "title": "Restaurant Integrations That Merge Every Order Channel",
+        "desc": "We connect POS systems with online ordering and delivery platforms. Kitchen staff work from one order queue instead of several tablets.",
+        "href": "/ecommerce-software-development"
       },
       {
         "id": "realEstate",
-        "title": "Real Estate",
-        "desc": "Property portal, CRM, payment and property management integrations.",
+        "title": "Real Estate Integrations That Route Leads Instantly",
+        "desc": "We link property portals, CRMs and payment systems. Enquiries reach the right agent and bookings update unit availability straight away.",
         "href": "/real-estate-software-development"
       },
       {
         "id": "employee",
-        "title": "HR & Payroll",
-        "desc": "HRMS, payroll, attendance and e-signature integrations.",
+        "title": "HR and Payroll Integrations That End Double Entry",
+        "desc": "We connect HRMS, attendance, payroll and e-signature tools. New starters are added once and appear in every system they need.",
         "href": "/custom-enterprise-software"
       }
     ]
   },
   "comparison": {
     "badge": "Manual vs Integrated",
-    "title": "Manual Data Entry vs API Integration",
-    "subtitle": "Here is what changes when your systems are connected properly.",
-    "columns": [
+    "title": "Manual Data Entry vs API Integration: What Really Changes",
+    "subtitle": "A side-by-side view of running separate tools by hand versus connecting them through APIs.",
+    "table": {
+      "caption": "Manual data entry compared with API integration",
+      "headers": ["", "Manual data entry", "API integration"],
+      "rows": [
+        ["Speed", "Updates wait until someone has time", "Data moves as soon as it changes"],
+        ["Accuracy", "Typos, duplicates and missed records", "Same data in every system"],
+        ["Staff time", "Hours spent copying between tools", "Staff focus on customers and decisions"],
+        ["Growth", "More orders mean more admin hires", "Higher volumes handled automatically"],
+        ["Failures", "Errors found when a customer complains", "Failed syncs trigger alerts and retries"],
+        ["Cost", "Ongoing labour cost every month", "One-time build plus light maintenance"]
+      ]
+    },
+    "note": "Already using a no-code automation tool that keeps breaking or hitting limits? <contact>Ask us about replacing it</contact> with a custom integration you control."
+  },
+  "reliability": {
+    "badge": "Reliability",
+    "title": "How We Keep API Integrations Reliable After Go-Live",
+    "subtitle": "Third-party APIs slow down, change and go offline. Integrations need to expect that and recover on their own.",
+    "items": [
       {
-        "title": "Manual processes and exports",
-        "bestFor": "Common when: tools were added one at a time",
-        "pros": [
-          "No setup needed"
-        ],
-        "cons": [
-          "Hours spent re-typing orders and invoices",
-          "Errors, duplicates and missed updates",
-          "Data is always out of date somewhere",
-          "Hard to scale as volumes grow"
-        ]
+        "title": "Error Handling and Automatic Retries",
+        "desc": "Temporary failures are retried with increasing delays. Requests are designed so a retry never creates a duplicate order or payment."
       },
       {
-        "title": "API integration",
-        "bestFor": "Best for: growing businesses with many systems",
-        "pros": [
-          "Data flows automatically in real time",
-          "Fewer errors and faster processes",
-          "Staff focus on customers, not copying data",
-          "Scales with orders and new tools",
-          "Monitored, with alerts if anything fails"
-        ],
-        "cons": [
-          "One-time integration development"
-        ]
+        "title": "Rate Limiting That Respects Provider Quotas",
+        "desc": "Requests are queued and paced to stay inside each provider's limits, so busy periods do not get your account blocked."
+      },
+      {
+        "title": "Logging and Alerts for Every Sync",
+        "desc": "Each request and response is logged. Repeated failures send an alert by email or Slack with enough detail to fix the cause quickly."
+      },
+      {
+        "title": "Versioning When a Third-Party API Changes",
+        "desc": "We track provider changelogs and deprecation notices, test new API versions in a sandbox and switch over before the old version is retired."
+      },
+      {
+        "title": "Monitoring and Health Checks After Launch",
+        "desc": "Dashboards show sync volumes, error rates and response times, and scheduled checks confirm each connection is still working."
+      },
+      {
+        "title": "Data Reconciliation Reports",
+        "desc": "Regular comparisons between systems spot records that did not match, so gaps are fixed before they reach reports or customers."
       }
     ],
-    "note": "Using a no-code automation tool that keeps breaking or hitting limits? We can replace it with robust custom integrations. <contact>Ask us</contact>."
+    "note": "Running integrations on cloud infrastructure? See how our <devops>cloud and DevOps services</devops> handle hosting and monitoring, or how we design public APIs for <saas>SaaS products</saas>."
+  },
+  "security": {
+    "badge": "Security",
+    "title": "API Integration Security That Protects Customer Data",
+    "subtitle": "Every connection is a door into your systems. These controls are part of every integration we build.",
+    "items": [
+      {
+        "title": "OAuth 2.0 and Scoped Access",
+        "desc": "Where providers support it, we use OAuth 2.0 with the narrowest scopes needed, so an integration can only reach the data it uses."
+      },
+      {
+        "title": "API Keys Stored in a Secrets Manager",
+        "desc": "Keys and tokens live in services such as AWS Secrets Manager or Azure Key Vault, never in source code or shared documents."
+      },
+      {
+        "title": "Encryption in Transit",
+        "desc": "All traffic between systems uses HTTPS with TLS, and webhook payloads are verified with signatures before they are processed."
+      },
+      {
+        "title": "Least-Privilege Access for People and Services",
+        "desc": "Engineers and service accounts get only the permissions their task requires, and access is removed when it is no longer needed."
+      },
+      {
+        "title": "Audit Logs of Data Access",
+        "desc": "Logs record which system read or changed which data and when, supporting security reviews and compliance checks."
+      },
+      {
+        "title": "Input Validation on Every Request",
+        "desc": "Incoming data is checked for type, size and format before it touches your database, blocking malformed or malicious payloads."
+      }
+    ]
   },
   "process": {
     "badge": "How We Work",
-    "title": "Our API Integration Process",
-    "subtitle": "A careful, tested process so integrations work reliably from day one.",
+    "title": "Our API Integration Process, From Data Map to Monitored Launch",
+    "subtitle": "Six steps that make sure the right data moves to the right place, and keeps moving after launch.",
+    "deliverableLabel": "You receive:",
+    "cta": "Book a Free 30-Minute Consultation",
     "steps": [
       {
-        "title": "Discovery & mapping",
-        "desc": "We list the systems, data and workflows involved and map exactly which data should move where and when."
+        "title": "Discovery and Data Mapping",
+        "desc": "We list every system involved and agree which fields move where, in which direction and how often.",
+        "deliverable": "a data map and integration scope."
       },
       {
-        "title": "API review & design",
-        "desc": "We review each system's API, authentication and limits, then design the integration flow and error handling."
+        "title": "API Review and Integration Design",
+        "desc": "We check each API's authentication, limits and data quality, then design the flow, error handling and fallback for each connection.",
+        "deliverable": "an integration design and written estimate."
       },
       {
-        "title": "Development",
-        "desc": "We build the integration or custom API with secure credentials, retries, logging and clear documentation."
+        "title": "Integration Development",
+        "desc": "Engineers build the connectors or custom API with secure credential storage, retries and logging.",
+        "deliverable": "working integrations in a test environment."
       },
       {
-        "title": "Testing",
-        "desc": "End-to-end testing in sandbox environments with real scenarios, edge cases and failures."
+        "title": "Sandbox and End-to-End Testing",
+        "desc": "We test real scenarios, edge cases and failure conditions against provider sandboxes before touching live data.",
+        "deliverable": "a test report covering each scenario."
       },
       {
-        "title": "Go-live",
-        "desc": "A controlled launch with data checks, so nothing is lost or duplicated during the switch."
+        "title": "Controlled Go-Live",
+        "desc": "Connections are switched on in stages with data checks, so nothing is lost or duplicated during the changeover.",
+        "deliverable": "live integrations and handover documentation."
       },
       {
-        "title": "Monitoring & support",
-        "desc": "Monitoring, alerts and updates when third-party APIs change, so integrations keep working."
+        "title": "API Monitoring and Support",
+        "desc": "We watch sync health and update integrations when providers change their APIs.",
+        "deliverable": "a monitoring dashboard and support plan."
       }
     ]
   },
   "tech": {
     "badge": "Integration Toolkit",
-    "title": "Integration Technologies and Standards",
-    "subtitle": "Proven protocols and practices for reliable, secure integrations.",
+    "title": "API Integration Technologies Matched to Each System",
+    "subtitle": "The right protocol and tooling depend on the systems you are connecting and how fresh the data needs to be.",
     "groups": [
       {
-        "title": "Protocols",
-        "items": [
-          "REST",
-          "SOAP",
-          "GraphQL",
-          "Webhooks",
-          "gRPC"
-        ]
+        "title": "Protocols for Every API Style",
+        "desc": "REST and GraphQL for modern platforms, SOAP for older enterprise systems, and webhooks when data must arrive in real time.",
+        "items": ["REST", "SOAP", "GraphQL", "Webhooks", "gRPC"]
       },
       {
-        "title": "Data Formats",
-        "items": [
-          "JSON",
-          "XML",
-          "CSV and EDI",
-          "HL7 / FHIR"
-        ]
+        "title": "Data Formats Across Industries",
+        "desc": "JSON for most web APIs, XML and EDI for legacy and supply-chain partners, and HL7 or FHIR for healthcare records.",
+        "items": ["JSON", "XML", "CSV and EDI", "HL7 / FHIR"]
       },
       {
-        "title": "Security",
-        "items": [
-          "OAuth 2.0",
-          "API keys",
-          "JWT",
-          "Encryption",
-          "IP allow-listing"
-        ]
+        "title": "Security Standards",
+        "desc": "Used to prove who is calling an API and limit what they can reach.",
+        "items": ["OAuth 2.0", "API keys", "JWT", "Encryption", "IP allow-listing"]
       },
       {
-        "title": "Reliability",
-        "items": [
-          "Queues",
-          "Retries",
-          "Idempotency",
-          "Rate limiting",
-          "Logging"
-        ]
+        "title": "Reliability Patterns",
+        "desc": "Used when integrations must survive outages, traffic spikes and duplicate events without losing data.",
+        "items": ["Queues", "Retries", "Idempotency", "Rate limiting", "Logging"]
       },
       {
-        "title": "Platforms",
-        "items": [
-          "Node.js",
-          "Python",
-          "Java",
-          ".NET",
-          "PHP",
-          "Cloud functions"
-        ]
+        "title": "Integration Platforms",
+        "desc": "Chosen to match your existing stack, with serverless functions for lightweight, event-driven connectors.",
+        "items": ["Node.js", "Python", "Java", ".NET", "PHP", "Cloud functions"]
+      }
+    ]
+  },
+  "caseStudies": {
+    "badge": "Our Work",
+    "title": "Integration Projects You Can Review",
+    "subtitle": "Live products where connecting third-party APIs was a core part of the build.",
+    "readMore": "Read the case study",
+    "viewAll": "See all case studies",
+    "items": [
+      {
+        "slug": "healthcare-ivr-platform",
+        "category": "HealthTech",
+        "title": "Patient Intake With Twilio IVR Integration",
+        "desc": "A patient intake system that routes calls through Twilio IVR and feeds clinical assessment dashboards, built on Angular, Spring Boot and PostgreSQL."
+      },
+      {
+        "slug": "lifestyle-gifting-ecommerce-app",
+        "category": "E-Commerce",
+        "title": "Shopping App Connected to Shopify and Payments",
+        "desc": "A Flutter shopping app integrated with the Shopify GraphQL API, Stripe and Tabby payments, and Firebase Cloud Messaging for notifications."
+      },
+      {
+        "slug": "mahasu-travels-crm",
+        "category": "Travel & Logistics",
+        "title": "Travel CRM With Lead and SMS Integrations",
+        "desc": "An operations CRM that collects Google and Meta ad leads, generates PDF quotations and sends updates through SMS webhooks."
       }
     ]
   },
   "why": {
     "badge": "Why Choose Us",
     "title": "Why Choose Us as Your API Integration Company",
-    "subtitle": "Integrations are only valuable if they keep working. That is where we focus.",
+    "subtitle": "Integrations only pay off if they keep working. This is how we make sure they do.",
     "items": [
       {
-        "title": "Broad integration experience",
-        "desc": "Payments, shipping, ERP, CRM, healthcare, travel, messaging and more."
+        "title": "One Team for Integration and Software",
+        "desc": "The engineers who connect your systems also build web, mobile and enterprise software, so they can fix problems on either side of an API."
       },
       {
-        "title": "Built for reliability",
-        "desc": "Retries, queues, idempotency and monitoring so failures do not lose data."
+        "title": "API Integration Consulting Before Any Build",
+        "desc": "We tell you when a ready-made connector is enough and when a custom integration is worth the cost."
       },
       {
-        "title": "Security first",
-        "desc": "Secure credential storage, encryption and least-privilege access on every integration."
+        "title": "Documentation Your Team Can Use",
+        "desc": "Every integration comes with a data map, setup notes and a troubleshooting guide, stored in your own repository."
       },
       {
-        "title": "Clear documentation",
-        "desc": "Every integration and custom API is documented for your team."
+        "title": "Itemised Quotes per Integration",
+        "desc": "Each connection is estimated separately, so you can start with the one that saves the most time."
       },
       {
-        "title": "Fixed, transparent pricing",
-        "desc": "Clear quotes per integration, with no surprise charges."
+        "title": "Replies Within 2 Business Hours",
+        "desc": "Our working hours overlap with US and UK business days, and an engineer answers integration questions within 2 business hours."
       },
       {
-        "title": "Ongoing maintenance",
-        "desc": "We update integrations when third-party APIs change, so your business keeps running."
+        "title": "You Own the Code and Credentials",
+        "desc": "Integration code, API accounts and keys are set up under your company, so nothing is locked to us."
       }
     ]
   },
   "faqs": {
     "badge": "FAQs",
-    "title": "API Integration FAQs",
-    "subtitle": "Quick answers about connecting your systems.",
+    "title": "API Integration Services FAQs",
+    "subtitle": "Clear answers to the questions buyers ask before connecting their systems.",
     "items": [
       {
-        "q": "What is API integration?",
-        "a": "API integration connects two or more software systems through their APIs so they can share data and trigger actions automatically, for example sending website orders to accounting and courier systems without manual entry."
-      },
-      {
-        "q": "What types of API integrations do you build?",
-        "a": "We build payment gateway, shipping and courier, ERP and accounting, CRM, ecommerce and marketplace, messaging and SMS, telephony, healthcare EHR/EMR, travel and booking, HR and payroll, and AI API integrations, plus custom APIs."
-      },
-      {
-        "q": "How is API integration scoped and delivered?",
-        "a": "A single third-party integration typically costs custom milestone-based tiers multi-system integrations custom milestone-based tiers and integration platforms or custom APIs from tailored milestone budgets depending on complexity."
+        "q": "How much do API integration services cost?",
+        "a": "Cost depends on the number of systems, whether data flows one way or both ways, the quality of each provider's API, data volumes and the security or compliance controls required. A single connection to a well-documented platform costs far less than linking several systems to a legacy ERP. After a free call we send an itemised quote for each integration."
       },
       {
         "q": "How long does an API integration take?",
-        "a": "A single integration usually takes 1 to 3 weeks. Connecting several systems with two-way sync takes 3 to 8 weeks, and larger integration platforms 2 months or more."
+        "a": "A single integration usually takes 1 to 3 weeks. Connecting several systems with two-way sync takes 3 to 8 weeks, and larger integration platforms 2 months or more. Timelines depend on API documentation, sandbox access and how quickly each provider approves production credentials, so we confirm a schedule after reviewing your systems."
       },
       {
-        "q": "What happens when a third-party API changes?",
-        "a": "We monitor integrations and offer maintenance plans that update them when providers change their APIs, so your workflows keep running without interruption."
+        "q": "What is the difference between API integration and API development?",
+        "a": "API integration connects systems that already have APIs, such as linking Stripe payments to QuickBooks invoices. API development means building a new API for your own software, so apps, partners or customers can connect to it. Many projects need both: a custom API for your platform and integrations with the third-party tools around it."
       },
       {
-        "q": "Can you build an API for our own software?",
-        "a": "Yes. We design and build secure, documented REST or GraphQL APIs for your software, so your mobile apps, partners and other systems can integrate with it."
+        "q": "Can you integrate our legacy or on-premise system?",
+        "a": "Yes. If the system has an API, we connect to it directly. If not, we can read from its database, exchange files on a schedule, or build a small API layer on top of it. A secure connection or agent handles systems behind your firewall, so data can flow without exposing the server to the internet."
+      },
+      {
+        "q": "What happens when a third-party API changes or goes down?",
+        "a": "When a provider goes offline, requests wait in a queue and retry automatically, so data is delayed rather than lost. For changes, we follow provider changelogs and deprecation notices, test new versions in a sandbox and update the integration before the old version stops working. Alerts tell us about unexpected failures straight away."
+      },
+      {
+        "q": "How do you secure API keys and customer data?",
+        "a": "API keys and tokens are stored in a secrets manager, never in code. We use OAuth 2.0 with limited scopes where providers support it, encrypt all traffic with TLS and verify webhook signatures. Access follows least privilege, and audit logs record which system touched which data, which supports reviews under rules such as GDPR."
+      },
+      {
+        "q": "Can you connect Salesforce or HubSpot with our ERP or accounting software?",
+        "a": "Yes. Common setups include creating customers and invoices in QuickBooks, Xero or an ERP when a deal closes in Salesforce or HubSpot, and sending payment status back to the CRM. We agree which system owns each field first, which prevents the two from overwriting each other with conflicting data."
+      },
+      {
+        "q": "Do you offer monitoring and support after go-live?",
+        "a": "Yes. Our support plans include health checks, error alerts, dashboard reviews and updates when providers change their APIs. If a sync fails, we investigate the cause, fix it and replay any missed records. Response times and monthly hours are agreed in writing, and you can add new integrations to the same plan."
       }
     ]
   },
   "related": {
     "title": "Explore more",
     "links": [
-      {
-        "label": "Custom enterprise software",
-        "href": "/custom-enterprise-software"
-      },
-      {
-        "label": "CRM software development",
-        "href": "/crm-software-development"
-      },
-      {
-        "label": "Ecommerce software development",
-        "href": "/ecommerce-software-development"
-      },
-      {
-        "label": "SaaS development",
-        "href": "/saas-development"
-      },
-      {
-        "label": "Web application development",
-        "href": "/web-application-development"
-      },
-      {
-        "label": "Cloud & DevOps services",
-        "href": "/cloud-devops"
-      },
-      {
-        "label": "AI & automation",
-        "href": "/ai-automation"
-      }
+      { "label": "Software development company", "href": "/software-development" },
+      { "label": "Custom enterprise software", "href": "/custom-enterprise-software" },
+      { "label": "CRM software development", "href": "/crm-software-development" },
+      { "label": "Cloud application development", "href": "/cloud-application-development" },
+      { "label": "SaaS development", "href": "/saas-development" },
+      { "label": "Integration case studies", "href": "/case-studies" }
     ]
   },
   "cta": {
-    "title": "Ready to Connect Your Systems?",
-    "subtitle": "Book a free consultation. Tell us which tools you use and get a clear integration plan and a fixed quote.",
-    "primary": "Book a Free Consultation",
+    "title": "Ready for API Integration Services That Keep Working?",
+    "subtitle": "Send us the list of systems you want connected. An engineer will reply within 2 business hours with a first integration plan.",
+    "primary": "Book My Integration Call",
     "secondary": "Send a Message"
   }
 }

@@ -33,7 +33,8 @@ export function createServiceLandingRoute({ ns, path, leadSource }: ServiceLandi
       description: t("meta.description"),
       path,
       locale: locale as Locale,
-      keywords: t.has("meta.keywords") ? (t.raw("meta.keywords") as string[]) : undefined,
+      // Pages whose meta title already carries a call to action skip the "| 360CloudTech" suffix.
+      absoluteTitle: t.has("meta.absoluteTitle") && t.raw("meta.absoluteTitle") === true,
     });
   }
 
@@ -56,7 +57,7 @@ export function createServiceLandingRoute({ ns, path, leadSource }: ServiceLandi
         <ServicePageJsonLd
           locale={locale as Locale}
           path={path}
-          title={t("meta.title")}
+          title={t.has("meta.serviceName") ? t("meta.serviceName") : t("meta.title")}
           description={t("meta.description")}
           serviceType={t.has("hero.label") ? t("hero.label") : undefined}
           steps={steps}

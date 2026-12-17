@@ -1,469 +1,527 @@
 {
   "meta": {
-    "title": "Software Development Services & Outsourcing",
-    "description": "Full-cycle software development services and dedicated engineering teams. Scale your engineering capacity with senior full-stack developers and agile squads.",
-    "keywords": [
-      "software development services",
-      "software development company",
-      "software development outsourcing",
-      "dedicated software development team",
-      "hire software developers",
-      "software engineering services",
-      "software development company UK",
-      "software development services USA"
-    ]
+    "title": "Software Development Company | Get a Free Estimate",
+    "absoluteTitle": true,
+    "serviceName": "Software Development Services",
+    "description": "Hire senior software developers for web, mobile, SaaS and AI products. US/UK time-zone overlap and full IP ownership. Book a free 30-minute call."
+  },
+  "breadcrumbParent": {
+    "label": "Services",
+    "href": "/services"
   },
   "breadcrumb": "Software Development",
+  "layout": ["offerings", "industries", "outsourcing", "process", "tech", "why", "costGuide"],
   "hero": {
     "label": "Software Development Services",
-    "title": "Software Development Company That Builds",
-    "highlight": "What Your Business Needs",
-    "subtitle": "Custom, enterprise, SaaS, and mobile software built by senior engineers in agile sprints for businesses in the USA, UK, and India with dedicated squads and full source-code ownership."
+    "title": "Software Development Company",
+    "highlight": "Building Products That Grow Your Business",
+    "subtitle": "Senior engineers who plan, build, test and support web, mobile, SaaS and AI software for businesses in the USA, UK and India."
   },
   "form": {
-    "topic": "software development"
+    "topic": "software development",
+    "submit": "Get a Free Project Estimate",
+    "whatsapp": "Prefer to chat? Message us on WhatsApp",
+    "options": [
+      "New web or mobile product",
+      "SaaS product or MVP",
+      "Dedicated software development team",
+      "Hire software developers (staff augmentation)",
+      "Take over an existing software project",
+      "AI features for existing software",
+      "Cloud application development"
+    ]
   },
   "intro": {
-    "badge": "Software Development Services",
-    "title": "Software That Fits the Way Your Business Works",
+    "badge": "Full-Cycle Software Development",
+    "title": "End-to-End Software Development Services From One Accountable Team",
     "paragraphs": [
-      "Every business eventually outgrows spreadsheets and off-the-shelf tools. That is when you need software made for the way you actually work. As a full-service <csd>custom software development company</csd>, we plan, design, build and support software that automates your processes, connects your systems and gives your customers a better experience.",
-      "We work with startups launching their first product, growing companies replacing manual work, and enterprises modernising legacy systems. Whether you need a web application, a mobile app, a SaaS platform, an ERP or an AI-powered tool, one accountable team handles everything: consulting, UI/UX design, engineering, testing, deployment and long-term maintenance.",
-      "You work directly with the developers writing your code, see working software every two weeks, and own 100% of the source code. Browse <work>projects we have delivered</work> or <contact>tell us about yours</contact>."
+      "Hiring a software development company should give you working software, not more coordination. We take a product from first idea to live release and keep improving it after launch. One team covers product planning, design, engineering, QA and support, so nothing falls between suppliers.",
+      "If you need a system shaped tightly around your own processes, see our <csd>custom software development</csd> service. For products that must scale on AWS, Azure or Google Cloud, explore <cloudapp>cloud application development</cloudapp>, or browse <work>software we have shipped</work>."
     ],
-    "highlightsTitle": "What you get with every project",
+    "highlightsTitle": "Included in every software engagement",
     "highlights": [
-      "Free consultation and feasibility analysis",
-      "Fixed-scope estimate before work starts",
-      "Senior engineers, no junior bait-and-switch",
-      "Two-week agile sprints with live demos",
-      "Automated testing and CI/CD from day one",
-      "Full source code and IP ownership",
-      "NDA signed before you share details",
-      "Post-launch support and maintenance"
+      "NDA signed before you share any detail",
+      "Written scope and estimate before work starts",
+      "Two-week sprints that end in a live demo",
+      "Code reviews and automated tests on each change",
+      "Shared task board and weekly written update",
+      "Source code and IP assigned to you",
+      "Handover documentation for your own team",
+      "Maintenance plan available after launch"
     ]
   },
   "offerings": {
     "badge": "What We Build",
-    "title": "Software Development Services We Offer",
-    "subtitle": "From a single business application to a complete product platform, these are the software development services clients hire us for most.",
+    "title": "Software Development Services That Cover Every Stage of Your Product",
+    "subtitle": "Pick one service or combine several. Each links to a page with the detail, process and FAQs for that type of build.",
     "discuss": "Discuss this project",
     "learnMore": "Learn more",
+    "cta": {
+      "text": "Not sure which of these fits your idea? Share a few lines about it and we will recommend the right mix of services, team size and first milestone.",
+      "button": "Help Me Choose the Right Service"
+    },
     "items": [
       {
         "id": "custom",
-        "title": "Custom Software Development",
-        "desc": "Software designed around your workflows instead of forcing your team to adapt to a generic tool. Ideal when off-the-shelf products are too rigid, too expensive per seat, or do not integrate with your systems.",
+        "title": "Custom Software Development That Fits How You Work",
+        "desc": "Bespoke systems for teams whose processes no packaged product handles well.",
         "bullets": [
-          "Business process automation",
-          "Internal tools and admin portals",
-          "Integrations with existing systems"
+          "Workflow mapping before any code",
+          "Approval rules and roles built in",
+          "Replaces spreadsheets and manual steps"
         ],
-        "href": "/custom-software-development"
+        "href": "/custom-software-development",
+        "linkLabel": "Explore custom software development"
       },
       {
         "id": "enterprise",
-        "title": "Enterprise Software Development",
-        "desc": "Secure, scalable enterprise applications for large teams, with role-based access, audit trails, single sign-on and integrations with ERP, CRM and data warehouses.",
+        "title": "Enterprise Software Development for Large, Regulated Teams",
+        "desc": "Applications for organisations with many departments, strict access control and audit requirements.",
         "bullets": [
-          "Enterprise application development",
-          "Legacy system modernisation",
-          "High-availability architecture"
+          "Single sign-on and role-based access",
+          "Audit trails for compliance reviews",
+          "Integration with ERP and data warehouses"
         ],
-        "href": "/custom-enterprise-software"
+        "href": "/enterprise-application-development",
+        "linkLabel": "See enterprise application development"
       },
       {
         "id": "saas",
-        "title": "SaaS Product Development",
-        "desc": "End-to-end SaaS application development, from MVP to a subscription platform serving thousands of customers. We build the product, billing, onboarding and admin, then keep improving it with you.",
+        "title": "SaaS Product Development From MVP to Paying Customers",
+        "desc": "Subscription products designed for sign-up, billing and growth from the first release.",
         "bullets": [
-          "Multi-tenant architecture",
-          "Subscriptions and billing",
-          "Product engineering after launch"
+          "Tenant isolation for customer data",
+          "Plans, trials and recurring billing",
+          "Admin console and usage reporting"
         ],
-        "href": "/saas-development"
+        "href": "/saas-development",
+        "linkLabel": "Explore SaaS development"
       },
       {
         "id": "web",
-        "title": "Web Application Development",
-        "desc": "Fast, secure web applications, portals and dashboards built with modern frameworks, designed to be easy to use on every screen and easy to extend later.",
+        "title": "Web Application Development Your Users Pick Up Instantly",
+        "desc": "Portals, dashboards and booking systems that run in any browser with nothing to install.",
         "bullets": [
-          "Customer and partner portals",
-          "Dashboards and reporting",
-          "Progressive web apps"
+          "Customer, partner and staff portals",
+          "Live dashboards and exports",
+          "Installable progressive web apps"
         ],
-        "href": "/web-application-development"
+        "href": "/web-application-development",
+        "linkLabel": "See web application development"
       },
       {
         "id": "mobile",
-        "title": "Mobile App Development",
-        "desc": "Android and iOS apps, built natively or with cross-platform frameworks so one codebase serves both stores. We handle design, development, store publishing and updates.",
+        "title": "Mobile App Development for iOS and Android",
+        "desc": "Phone apps for customers or field teams, built natively or from one shared codebase.",
         "bullets": [
-          "Android and iPhone apps",
-          "Cross-platform apps",
-          "Store publishing and updates"
+          "Kotlin, Swift, Flutter or React Native",
+          "Offline use with background sync",
+          "App Store and Google Play releases"
         ],
-        "href": "/mobile-app-development"
+        "href": "/mobile-app-development",
+        "linkLabel": "Explore mobile app development"
+      },
+      {
+        "id": "cloud",
+        "title": "Cloud Application Development That Scales on Demand",
+        "desc": "Cloud-native software on AWS, Azure or Google Cloud that grows with traffic instead of crashing under it.",
+        "bullets": [
+          "Containers, serverless or microservices",
+          "Infrastructure as code and CI/CD",
+          "Migration of older apps to the cloud"
+        ],
+        "href": "/cloud-application-development",
+        "linkLabel": "See cloud application development"
       },
       {
         "id": "ai",
-        "title": "AI Software Development",
-        "desc": "Practical AI that saves time: assistants, document processing, predictions and recommendations built into your software, using your data securely.",
+        "title": "AI Software Development That Removes Repetitive Work",
+        "desc": "Language models and machine learning added to your software where they save real staff time.",
         "bullets": [
-          "AI assistants and chatbots",
-          "Document and data extraction",
-          "Predictive analytics"
+          "Assistants trained on your own documents",
+          "Invoice and form data extraction",
+          "Demand and churn predictions"
         ],
-        "href": "/ai-automation"
+        "href": "/ai-automation",
+        "linkLabel": "Explore AI and automation"
       },
       {
         "id": "erp",
-        "title": "ERP Software Development",
-        "desc": "Custom ERP software that brings inventory, procurement, production, HR and finance into one system, built around how your company operates rather than a vendor's template.",
+        "title": "ERP Software Development That Unifies Your Operations",
+        "desc": "One system for stock, purchasing, production, HR and finance, modelled on how your company runs.",
         "bullets": [
-          "Modules built to your process",
-          "Multi-branch and multi-warehouse",
-          "Accounting and tax integrations"
+          "Modules added in planned phases",
+          "Multi-branch and multi-warehouse data",
+          "Links to your accounting and tax tools"
         ],
-        "href": "/custom-enterprise-software"
+        "href": "/custom-enterprise-software",
+        "linkLabel": "See custom enterprise software"
       },
       {
         "id": "crm",
-        "title": "CRM Software Development",
-        "desc": "A CRM that matches your sales and service process, on web and mobile, with lead tracking, follow-up automation, quotations and reports your team will actually use.",
+        "title": "CRM Software Development That Stops Leads Going Cold",
+        "desc": "A CRM built around your sales stages, follow-up rules and reports, on desktop and phone.",
         "bullets": [
-          "Lead and pipeline management",
-          "Automated follow-ups",
-          "Sales and service reports"
+          "Leads captured from web forms and ads",
+          "Reminders and follow-up sequences",
+          "Pipeline and team performance reports"
         ],
-        "href": "/crm-software-development"
+        "href": "/crm-software-development",
+        "linkLabel": "Explore CRM software development"
       },
       {
         "id": "ecommerce",
-        "title": "E-commerce Software Development",
-        "desc": "Online stores and marketplaces built for growth, with fast storefronts, secure payments, order management and integrations with your inventory and delivery partners.",
+        "title": "E-commerce Software Development Built to Sell More",
+        "desc": "Stores and marketplaces with quick checkout and back-office tools that keep orders moving.",
         "bullets": [
-          "B2C and B2B stores",
-          "Marketplaces and multi-vendor",
-          "POS and inventory sync"
+          "B2C, B2B and multi-vendor stores",
+          "Payment and courier connections",
+          "Stock synced with POS and warehouses"
         ],
-        "href": "/ecommerce-software-development"
+        "href": "/ecommerce-software-development",
+        "linkLabel": "See e-commerce software development"
       },
       {
         "id": "inventory",
-        "title": "Stock & Inventory Management Software",
-        "desc": "Know exactly what you have, where it is and when to reorder. Barcode scanning, multi-location stock, purchase orders and low-stock alerts in one simple system.",
+        "title": "Inventory Management Software That Ends Stock Surprises",
+        "desc": "Track every item across locations and reorder before shelves run empty.",
         "bullets": [
-          "Barcode and batch tracking",
-          "Multi-warehouse stock",
-          "Reorder alerts and reports"
+          "Barcode scanning and batch numbers",
+          "Stock levels per warehouse",
+          "Low-stock alerts and purchase orders"
         ],
-        "href": "/stock-management-software"
+        "href": "/stock-management-software",
+        "linkLabel": "Explore stock management software"
       },
       {
         "id": "complaint",
-        "title": "Complaint Management Software",
-        "desc": "An online portal where customers log complaints and your team tracks each one to resolution, with automatic assignment, SLA timers and status updates by email or SMS.",
+        "title": "Complaint Management Software That Closes Tickets Faster",
+        "desc": "A customer portal and staff workflow that routes each complaint to the right person.",
         "bullets": [
-          "Customer self-service portal",
-          "Auto-assignment and escalation",
-          "SLA tracking and reports"
+          "Online complaint and service requests",
+          "Automatic assignment and escalation",
+          "SLA timers with email or SMS updates"
         ],
-        "href": "/online-complaint-management-system"
+        "href": "/online-complaint-management-system",
+        "linkLabel": "See complaint management software"
       },
       {
         "id": "embedded",
-        "title": "Embedded, IoT & Firmware Development",
-        "desc": "Software for connected devices: firmware, device communication, cloud dashboards and mobile control apps for IoT, industrial and automotive products.",
+        "title": "IoT and Embedded Software Development for Connected Devices",
+        "desc": "Firmware, device-to-cloud messaging and control apps for hardware products.",
         "bullets": [
-          "Firmware and embedded systems",
-          "IoT device dashboards",
-          "Device-to-cloud integration"
-        ]
+          "Firmware for microcontrollers",
+          "Device data streamed to cloud dashboards",
+          "Mobile apps that control devices"
+        ],
+        "cta": "Scope My IoT Project"
       }
     ]
   },
   "industries": {
     "badge": "Industries",
-    "title": "Industries We Build Software For",
-    "subtitle": "Industry experience means fewer surprises. We already know the regulations, workflows and integrations your sector depends on.",
+    "title": "Industry Software Development That Understands Your Sector",
+    "subtitle": "Each sector has its own rules, busy seasons and systems. These are the products we most often build in each one.",
     "items": [
       {
         "id": "healthcare",
-        "title": "Healthcare",
-        "desc": "Healthcare software development services for clinics, hospitals and health-tech companies: patient portals, telemedicine, EHR integrations and HIPAA-compliant software, plus medical device software support.",
+        "title": "Healthcare Software That Protects Patient Data",
+        "desc": "We build patient intake portals, appointment systems and clinical dashboards. Access controls and audit logs are designed in for privacy rules such as HIPAA.",
         "href": "/healthcare-software-development"
       },
       {
         "id": "fintech",
-        "title": "Fintech & Banking",
-        "desc": "Fintech software development for lenders, payment providers and banks: secure transactions, KYC, loan management and financial app development with audit-ready reporting.",
+        "title": "Fintech Software Built for Audits and Trust",
+        "desc": "Typical builds include loan management, payment flows and customer onboarding with KYC checks. Every transaction is logged so reports stand up to review.",
         "href": "/fintech-software-development"
       },
       {
         "id": "logistics",
-        "title": "Logistics & Transportation",
-        "desc": "Logistics software development for fleet tracking, dispatch, warehouse management and transportation apps for drivers and customers.",
+        "title": "Logistics Software That Keeps Fleets Moving",
+        "desc": "We develop dispatch boards, driver apps and shipment tracking portals. Live location data replaces phone calls asking where a delivery is.",
         "href": "/logistics-software-development"
       },
       {
         "id": "realEstate",
-        "title": "Real Estate",
-        "desc": "Real estate software development for developers and brokers: project management, sales and booking, property portals and development accounting software.",
+        "title": "Real Estate Software That Turns Enquiries Into Bookings",
+        "desc": "Common projects are property listing portals, sales CRMs and unit booking systems. Developers and brokers get one view of every lead and unit status.",
         "href": "/real-estate-software-development"
       },
       {
         "id": "manufacturing",
-        "title": "Manufacturing & Automotive",
-        "desc": "Production planning, quality inspection, maintenance and automotive software that connects machines, people and data on the shop floor.",
+        "title": "Manufacturing Software That Connects the Shop Floor",
+        "desc": "We build production planning tools, quality inspection apps and maintenance schedulers. Supervisors see output and defects as they happen, not at month end.",
         "href": "/manufacturing-software-development"
       },
       {
         "id": "education",
-        "title": "Education & E-learning",
-        "desc": "E-learning app development, student portals, online assessments and course platforms for schools, coaching institutes and edtech startups.",
+        "title": "Education Software That Makes Learning Easy to Access",
+        "desc": "Our education work covers course platforms, student portals and online assessments. Video lessons, schedules and fee payments sit in one place.",
         "href": "/education-software-development"
       },
       {
         "id": "travel",
-        "title": "Travel & Tourism",
-        "desc": "Travel software development for booking engines, tour operator CRMs and itinerary apps that handle peak-season traffic.",
+        "title": "Travel Software That Wins Bookings in Peak Season",
+        "desc": "We build tour package websites, travel CRMs and quotation tools. Agents answer enquiries faster with itineraries generated in minutes.",
         "href": "/travel-software-development"
       },
       {
         "id": "retail",
-        "title": "Retail & Direct Selling",
-        "desc": "POS software development, loyalty programmes and MLM software development for direct-selling businesses, with commission plans and distributor apps.",
+        "title": "Retail Software That Syncs Stores and Online Sales",
+        "desc": "Typical builds are POS integrations, loyalty programmes and inventory sync across channels. Stock and prices stay consistent in every store and on the website.",
         "href": "/retail-software-development"
       }
     ]
   },
   "outsourcing": {
-    "badge": "Offshore Software Development",
-    "title": "Outsource Your Project Without the Usual Risks",
-    "subtitle": "Software development outsourcing should cut costs, not create headaches. Choose the engagement model that fits your budget and the level of control you want.",
+    "badge": "Software Development Outsourcing",
+    "title": "Software Development Outsourcing Without Losing Control",
+    "subtitle": "Pick the engagement model that suits your budget and in-house skills, then switch as your product and team grow.",
     "items": [
       {
         "id": "dedicated",
-        "title": "Dedicated Development Team",
-        "desc": "An offshore development team that works only on your product: developers, QA, designer and a project lead, managed by us and directed by you.",
-        "bestFor": "Long-term products"
+        "title": "Dedicated Software Development Team for Long-Term Products",
+        "desc": "Developers, QA, a designer and a project lead who work only on your product, with priorities set by you.",
+        "bestFor": "Products with a long roadmap"
       },
       {
         "id": "augmentation",
-        "title": "Software Staff Augmentation",
-        "desc": "Add experienced offshore software developers to your in-house team in days, not months. Scale up for a release and scale down after it.",
-        "bestFor": "Extra capacity"
+        "title": "Software Staff Augmentation to Fill Skill Gaps",
+        "desc": "Individual developers who join your in-house team, follow your process and report to your lead.",
+        "bestFor": "Extra hands for a deadline"
       },
       {
         "id": "fixed",
-        "title": "Fixed-Price Projects",
-        "desc": "Scope, milestones and price agreed upfront. The safest way to outsource app development or a well-defined software project.",
-        "bestFor": "MVPs and defined scope"
+        "title": "Fixed-Price Projects for a Defined Scope",
+        "desc": "Features, milestones and price agreed in writing before development starts.",
+        "bestFor": "MVPs and well-defined builds"
       },
       {
         "id": "subscription",
-        "title": "Software Development as a Service",
-        "desc": "A monthly plan for continuous product engineering: new features, improvements and maintenance without hiring a full in-house team.",
-        "bestFor": "Ongoing development"
+        "title": "Monthly Product Engineering for Steady Progress",
+        "desc": "A set number of engineering hours each month for new features, fixes and upgrades.",
+        "bestFor": "Continuous improvement"
       }
     ],
-    "pointsTitle": "Why outsourcing to us works",
+    "table": {
+      "title": "Dedicated Team vs Staff Augmentation vs Fixed-Price",
+      "caption": "Comparison of software development engagement models",
+      "headers": ["", "Dedicated team", "Staff augmentation", "Fixed-price project"],
+      "rows": [
+        ["Best for", "Products with an ongoing roadmap", "Adding skills to your existing team", "A clearly defined scope or MVP"],
+        ["Control", "You set priorities; we manage the team day to day", "Your lead directs the developers directly", "We manage delivery against agreed milestones"],
+        ["Billing", "Monthly, per team member", "Monthly or hourly, per developer", "Per milestone, at an agreed price"],
+        ["Typical start time", "Usually 1 to 2 weeks", "Often within days", "Once scope and milestones are signed off"]
+      ]
+    },
+    "location": {
+      "title": "Offshore vs Nearshore vs In-House Development",
+      "paragraphs": [
+        "An in-house team gives the closest control but takes months to hire and carries fixed salary costs. Nearshore partners sit in a neighbouring time zone and usually cost more than offshore teams. An offshore software development company offers the widest talent pool at a lower rate, provided working hours and communication are planned well.",
+        "We are based in India and schedule part of each working day to overlap with US and UK business hours. Calls, code reviews and urgent fixes happen while you are online, and written updates cover the rest. <contact>Ask us how the overlap would work for your time zone</contact>."
+      ]
+    },
+    "pointsTitle": "How we keep outsourced work visible",
     "points": [
-      "Offshore rates with senior, vetted engineers",
-      "Working-hour overlap for the US, UK, Europe, Middle East and Australia",
-      "Direct Slack or Teams access to your developers",
-      "Weekly demos, shared task board and written reports",
-      "NDA, secure access controls and 100% IP transfer",
-      "Nearshore-style communication from an offshore team"
+      "Direct Slack or Microsoft Teams channel with the developers",
+      "Shared Jira or Trello board you can check any time",
+      "Demo of working software at the end of every sprint",
+      "Pull requests reviewed before code is merged",
+      "Access to repositories and cloud accounts in your name",
+      "Signed NDA and IP assignment before work starts"
     ],
-    "note": "Searching for software developers near you? We are remote-first and schedule every call in your time zone, so you get the responsiveness of a local partner at offshore cost. <contact>Talk to us</contact> about which model fits."
+    "note": "Unsure whether a dedicated team or a fixed-price project suits your budget? <contact>Compare the models with an engineer</contact> before you commit."
   },
   "process": {
     "badge": "How We Work",
-    "title": "Our Development Process, Step by Step",
-    "subtitle": "A proven agile process that keeps you in control, from the first feasibility check to continuous deployment and support.",
+    "title": "Agile Software Development Process With a Deliverable at Every Step",
+    "subtitle": "Seven stages of the software development life cycle (SDLC), each ending in something you can review and keep.",
+    "deliverableLabel": "You receive:",
+    "cta": "Book a Free 30-Minute Consultation",
     "steps": [
       {
-        "title": "Consulting & Feasibility Analysis",
-        "desc": "We study your goals, users and existing systems, check technical and budget feasibility, and recommend whether to build, buy or integrate."
+        "title": "Consulting and Feasibility: Know It Will Work Before You Spend",
+        "desc": "We review your goals, users and current systems, then test whether the idea is technically and commercially realistic.",
+        "deliverable": "a feasibility summary with a recommendation to build, buy or integrate."
       },
       {
-        "title": "Planning & Architecture",
-        "desc": "We define scope, pick the right technology stack, design the architecture and data model, and break the work into milestones."
+        "title": "Planning and Architecture for Scalable Software",
+        "desc": "We choose the technology stack, design the data model and split the work into milestones.",
+        "deliverable": "an architecture outline, milestone plan and written estimate."
       },
       {
-        "title": "UI/UX Design",
-        "desc": "Wireframes and clickable prototypes tested with real users, so the product is easy to use before development starts."
+        "title": "UI/UX Design Users Understand Without Training",
+        "desc": "Wireframes become clickable prototypes that real users try before development begins.",
+        "deliverable": "approved screen designs and a clickable prototype."
       },
       {
-        "title": "Agile Development",
-        "desc": "Two-week sprints with a live demo at the end of each. For urgent needs we use rapid application development to get a working version in front of users fast."
+        "title": "Agile Development in Two-Week Sprints",
+        "desc": "Engineers build in short sprints and show finished features at the end of each one. Urgent releases can be fast-tracked with a smaller first version.",
+        "deliverable": "working features in a staging environment every two weeks."
       },
       {
-        "title": "Testing & Quality Assurance",
-        "desc": "Automated unit, integration and end-to-end tests, plus performance and security checks, run on every change."
+        "title": "QA and Testing That Catches Issues Early",
+        "desc": "Automated unit, integration and end-to-end tests run on every change, alongside manual checks and performance tests.",
+        "deliverable": "test reports and a list of resolved issues before each release."
       },
       {
-        "title": "CI/CD & Deployment",
-        "desc": "Continuous integration and continuous deployment pipelines push tested code to production safely, with monitoring and instant rollback."
+        "title": "CI/CD Deployment With Safe Rollback",
+        "desc": "Pipelines release tested code to production, and a faulty release can be rolled back to the previous version.",
+        "deliverable": "a live release, deployment pipeline and monitoring dashboard."
       },
       {
-        "title": "Support & Evolution",
-        "desc": "Bug fixes, security patches, performance tuning and new features, from the same team that built your software."
+        "title": "Maintenance and Support That Keeps Software Healthy",
+        "desc": "The same team fixes bugs, applies security updates and adds features after launch.",
+        "deliverable": "a support plan with agreed response times and monthly updates."
       }
     ]
   },
   "tech": {
     "badge": "Technologies",
-    "title": "Technologies We Work With",
-    "subtitle": "We choose proven technology that fits your project, team and budget, not whatever is trending.",
+    "title": "Software Engineering Technologies Chosen for Your Project",
+    "subtitle": "We pick tools for the job, your team's skills and long-term maintenance, not for what is trending.",
     "groups": [
       {
-        "title": "Backend",
-        "items": [
-          "Java",
-          "Python",
-          ".NET",
-          "PHP & Laravel",
-          "Node.js",
-          "Go"
-        ]
+        "title": "Scalable Backend Engineering",
+        "desc": "Used for business logic, APIs and data processing; Java and .NET for large enterprise systems, Node.js and Python for fast-moving products.",
+        "items": ["Java", "Python", ".NET", "PHP & Laravel", "Node.js", "Go"]
       },
       {
-        "title": "Frontend",
-        "items": [
-          "React",
-          "Next.js",
-          "Angular",
-          "Vue.js",
-          "TypeScript"
-        ]
+        "title": "Fast Frontend Interfaces",
+        "desc": "Used for customer portals and dashboards, with Next.js when search visibility and page speed matter.",
+        "items": ["React", "Next.js", "Angular", "Vue.js", "TypeScript"]
       },
       {
-        "title": "Mobile",
-        "items": [
-          "Android (Kotlin)",
-          "iOS (Swift)",
-          "Flutter",
-          "React Native"
-        ]
+        "title": "Mobile App Frameworks",
+        "desc": "Native code when an app needs deep device access; Flutter or React Native when one codebase should serve both stores.",
+        "items": ["Android (Kotlin)", "iOS (Swift)", "Flutter", "React Native"]
       },
       {
-        "title": "Cloud & DevOps",
-        "items": [
-          "AWS",
-          "Azure",
-          "Google Cloud",
-          "Docker",
-          "Kubernetes",
-          "CI/CD pipelines"
-        ]
+        "title": "Cloud and DevOps Automation",
+        "desc": "Used to host, scale and release software automatically, on the cloud provider that suits your workload.",
+        "items": ["AWS", "Azure", "Google Cloud", "Docker", "Kubernetes", "CI/CD pipelines"]
       },
       {
-        "title": "Data & AI",
-        "items": [
-          "PostgreSQL",
-          "MySQL",
-          "MongoDB",
-          "Redis",
-          "LLMs",
-          "Machine learning"
-        ]
+        "title": "Data, AI and Machine Learning",
+        "desc": "Relational databases for transactions, document stores and caches for speed, and AI models where they replace manual review.",
+        "items": ["PostgreSQL", "MySQL", "MongoDB", "Redis", "LLMs", "Machine learning"]
       }
     ]
   },
   "why": {
     "badge": "Why Choose Us",
-    "title": "What Makes Us Different From Other Software Development Companies",
-    "subtitle": "There are thousands of software development firms. Here is why businesses choose us and stay for years.",
+    "title": "Why Businesses Choose Us as Their Outsourced Software Development Company",
+    "subtitle": "How we work in practice, so you can judge for yourself before signing.",
     "items": [
       {
-        "title": "Senior engineers only",
-        "desc": "Every developer is individually assessed. You meet the people who will build your software before you sign."
+        "title": "Meet Your Software Developers Before You Sign",
+        "desc": "We introduce the engineers who would work on your project during the proposal stage, so you can ask them technical questions directly."
       },
       {
-        "title": "Transparent pricing",
-        "desc": "Itemised, fixed-scope estimates with no hidden charges, whether you are a startup or an enterprise."
+        "title": "Itemised Estimates You Can Compare",
+        "desc": "Estimates list each feature or milestone separately, so you can see what drives the cost and decide what to build first."
       },
       {
-        "title": "Small-team speed, big-company process",
-        "desc": "The attention of a small software development company with the security, testing and documentation of a large one."
+        "title": "Code Quality You Can Inspect",
+        "desc": "Your repositories sit in your own GitHub, GitLab or Bitbucket account. Every change goes through a pull request and code review that you can read."
       },
       {
-        "title": "Industry experience",
-        "desc": "Healthcare, fintech, logistics, real estate, retail and manufacturing projects delivered and running in production."
+        "title": "Working Hours That Overlap With Yours",
+        "desc": "Part of every working day overlaps with US and UK hours, and a named contact replies to messages within 2 business hours."
       },
       {
-        "title": "You own everything",
-        "desc": "Source code, designs, documentation and cloud accounts are yours from day one."
+        "title": "Full IP Ownership From the First Commit",
+        "desc": "An IP assignment is part of the contract. Code, designs, documentation and cloud accounts belong to you, not to us."
       },
       {
-        "title": "Long-term support",
-        "desc": "SLA-backed maintenance and continuous improvement after launch, not a hand-off and goodbye."
+        "title": "Proof in Our Case Studies",
+        "desc": "Our case studies show live healthcare, travel, real estate, e-commerce and education products, with the stack and scope of each build."
       }
     ]
   },
-  "faqs": {
-    "badge": "FAQs",
-    "title": "Frequently Asked Questions",
-    "subtitle": "Quick answers for businesses planning a software project.",
+  "costGuide": {
+    "badge": "Pricing Guide",
+    "title": "How Much Does Software Development Cost?",
+    "subtitle": "There is no fixed price list because no two products are the same size. These five factors decide most of the budget.",
     "items": [
       {
-        "q": "What is software development?",
-        "a": "Software development is the process of planning, designing, building, testing and maintaining applications that solve a business problem. It covers web and mobile apps, enterprise systems, SaaS products and the software inside connected devices."
+        "title": "Scope: How Many Features and User Roles",
+        "desc": "Each screen, workflow and permission level adds design, build and testing time. A focused first release costs far less than a full platform."
       },
       {
-        "q": "Why does my business need software development services?",
-        "a": "Custom software automates repetitive work, connects tools that do not talk to each other and gives customers a faster experience. Businesses usually need it once spreadsheets, manual processes or off-the-shelf tools start slowing growth or costing too much per user."
+        "title": "Platforms: Web, iOS, Android or All Three",
+        "desc": "Every extra platform adds work. Cross-platform frameworks can reduce the cost of serving both app stores."
       },
       {
-        "q": "What services does a software development company provide?",
-        "a": "A full-service software development company handles consulting and feasibility analysis, UI/UX design, custom, web, mobile, SaaS and enterprise development, integrations, testing, cloud deployment and maintenance. We provide all of these under one accountable team."
+        "title": "Integrations With Your Existing Systems",
+        "desc": "Connecting payments, CRM, ERP or legacy databases adds effort, especially when a system has poor documentation or no API."
       },
       {
-        "q": "How does the software development process work?",
-        "a": "We start with consulting and a feasibility check, then plan the architecture and design the interface. Development runs in two-week agile sprints with a demo after each, followed by automated testing, CI/CD deployment and ongoing support."
+        "title": "Team Model: Dedicated, Augmented or Fixed-Price",
+        "desc": "Monthly team billing suits evolving products, while fixed-price suits a stable scope. The model changes how and when you pay."
       },
       {
-        "q": "How long does it take to develop software?",
-        "a": "A simple app or MVP usually takes 6 to 10 weeks, a business application 3 to 5 months, and an enterprise platform 5 months or more. You see working software at the end of every sprint, not just at launch."
+        "title": "Timeline: How Fast You Need to Launch",
+        "desc": "A tighter deadline needs more engineers working in parallel, which raises the monthly cost even if total effort stays similar."
+      }
+    ],
+    "note": "Connecting several tools? Our <api>API integration services</api> page explains what drives integration effort. After a free call, we send an itemised estimate for your exact scope.",
+    "cta": "Request an Itemised Estimate"
+  },
+  "faqs": {
+    "badge": "FAQs",
+    "title": "Software Development Company FAQs: Answers Before You Hire",
+    "subtitle": "What buyers in the USA, UK and India ask us most before starting a project.",
+    "items": [
+      {
+        "q": "How much does it cost to hire a software development company?",
+        "a": "The cost depends on scope, number of platforms, integrations, the engagement model and how quickly you need to launch. A small first release costs far less than a multi-platform product. After a free 30-minute call, we send an itemised estimate that breaks the work into milestones, so you can see exactly what each part costs and decide what to build first."
       },
       {
-        "q": "How is custom software development scoped and delivered?",
-        "a": "Every software project is scoped based on your technical requirements, architectural complexity, integrations, and performance goals. We offer flexible engagement models including dedicated agile squads and milestone-based project delivery, complete with NDA protection, weekly demos, and 100% intellectual property ownership."
+        "q": "How long does a software development project take?",
+        "a": "A simple app or MVP usually takes 6 to 10 weeks, a business application 3 to 5 months, and an enterprise platform 5 months or more. The timeline depends on features, integrations and how quickly decisions are made. You see working software at the end of every two-week sprint rather than waiting until launch day."
+      },
+      {
+        "q": "What is the difference between outsourcing and staff augmentation?",
+        "a": "With outsourcing, you hand us a project or product and we manage the team, process and delivery against agreed goals. With staff augmentation, our developers join your existing team and your own lead directs their daily work. Outsourcing suits companies without a technical manager; augmentation suits teams that need extra skills or capacity quickly."
+      },
+      {
+        "q": "How do you work with clients in the USA and UK from India?",
+        "a": "We schedule part of every working day to overlap with US and UK business hours. That time is used for stand-ups, demos and urgent fixes, while written updates cover the rest. You get a shared Slack or Teams channel, a task board you can check any time, and a named contact who replies within 2 business hours."
+      },
+      {
+        "q": "Who owns the source code and IP?",
+        "a": "You do. Our contract includes an IP assignment, and the code lives in repositories under your own account from the first commit. Designs, documentation, infrastructure scripts and cloud accounts also belong to you. If you later bring development in-house or change supplier, you already hold everything needed to continue."
+      },
+      {
+        "q": "How do you keep our project and data secure?",
+        "a": "We sign an NDA before you share details. Engineers get only the access their role needs, credentials are stored in a secrets manager, and we use test data instead of production data wherever possible. Access is removed when someone leaves the project, and code changes are reviewed before they are merged."
+      },
+      {
+        "q": "Can you take over an existing software project?",
+        "a": "Yes. We start with a code and architecture review to understand the current state, risks and technical debt. You receive a written report with priorities, then we stabilise the system, fix urgent issues and continue feature work. Access to the existing repository, hosting and any documentation helps the handover go faster."
+      },
+      {
+        "q": "Do you provide support and maintenance after launch?",
+        "a": "Yes. After go-live we offer maintenance plans covering monitoring, bug fixes, security updates, dependency upgrades and new features. The engineers who built the software usually stay on it, so there is no relearning. Response times and monthly hours are agreed in writing, and you can scale the plan up or down."
       }
     ]
   },
   "related": {
     "title": "Explore more",
     "links": [
-      {
-        "label": "Custom software development",
-        "href": "/custom-software-development"
-      },
-      {
-        "label": "All services",
-        "href": "/services"
-      },
-      {
-        "label": "Industries we serve",
-        "href": "/industries"
-      },
-      {
-        "label": "Case studies",
-        "href": "/case-studies"
-      },
-      {
-        "label": "About our team",
-        "href": "/about"
-      }
+      { "label": "Custom software development", "href": "/custom-software-development" },
+      { "label": "Cloud application development", "href": "/cloud-application-development" },
+      { "label": "Enterprise application development", "href": "/enterprise-application-development" },
+      { "label": "API integration services", "href": "/api-integration" },
+      { "label": "Software case studies", "href": "/case-studies" },
+      { "label": "Contact our team", "href": "/contact" }
     ]
   },
   "cta": {
-    "title": "Ready to Start Your Software Project?",
-    "subtitle": "Book a free 30-minute consultation. Get honest advice, a clear plan and a transparent estimate from a senior engineer.",
-    "primary": "Book a Free Consultation",
+    "title": "Ready to Hire a Software Development Company That Replies Fast?",
+    "subtitle": "Tell us about your product and a senior engineer will reply within 2 business hours with next steps and a free 30-minute call.",
+    "primary": "Schedule My Free Call",
     "secondary": "Send a Message"
   }
 }

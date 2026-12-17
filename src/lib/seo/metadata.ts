@@ -6,7 +6,6 @@ import {
   localePath,
   OG_LOCALE,
   SITE_DESCRIPTION,
-  SITE_KEYWORDS,
   SITE_NAME,
   SITE_URL,
   THEME_COLOR,
@@ -21,7 +20,6 @@ type BuildPageMetadataOptions = {
   type?: "website" | "article";
   /** Skip the "| 360CloudTech" template (home page already carries the brand). */
   absoluteTitle?: boolean;
-  keywords?: string[];
   noindex?: boolean;
   publishedTime?: string;
   modifiedTime?: string;
@@ -71,7 +69,6 @@ export function buildPageMetadata({
   image,
   type = "website",
   absoluteTitle = false,
-  keywords,
   noindex = false,
   publishedTime,
   modifiedTime,
@@ -84,7 +81,6 @@ export function buildPageMetadata({
   return {
     title: absoluteTitle ? { absolute: title } : title,
     description: metaDescription,
-    ...(keywords?.length ? { keywords } : {}),
     alternates: {
       canonical,
       languages: {
@@ -157,7 +153,6 @@ export function buildRootMetadata(): Metadata {
     },
     description: SITE_DESCRIPTION,
     applicationName: SITE_NAME,
-    keywords: SITE_KEYWORDS,
     authors: [{ name: SITE_NAME, url: SITE_URL }],
     creator: SITE_NAME,
     publisher: SITE_NAME,

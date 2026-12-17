@@ -152,7 +152,8 @@
           "Middleware and message queues",
           "Identity and SSO integration"
         ],
-        "href": "/api-integration"
+        "href": "/api-integration",
+        "linkLabel": "Explore API integration services"
       },
       {
         "id": "rapid",

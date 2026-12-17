@@ -871,6 +871,16 @@ export default function Home() {
             </Magnetic>
             <p className="mt-6 text-sm text-white/75">
               {t.rich("enterpriseServices.cloudLink", {
+                sd: (chunks) => (
+                  <Link href="/software-development" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">
+                    {chunks}
+                  </Link>
+                ),
+                api: (chunks) => (
+                  <Link href="/api-integration" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">
+                    {chunks}
+                  </Link>
+                ),
                 cloudapp: (chunks) => (
                   <Link href="/cloud-application-development" className="font-semibold text-amber-200 underline underline-offset-4 hover:text-white">
                     {chunks}

@@ -19,7 +19,15 @@
     "href": "/services"
   },
   "breadcrumb": "Cloud Application Development",
-  "layout": ["offerings", "tech", "industries", "process", "caseStudies", "outsourcing", "why"],
+  "layout": [
+    "offerings",
+    "tech",
+    "industries",
+    "process",
+    "caseStudies",
+    "outsourcing",
+    "why"
+  ],
   "form": {
     "topic": "cloud application development",
     "options": [
@@ -44,7 +52,7 @@
     "paragraphs": [
       "A cloud application is software that lives on cloud infrastructure instead of a server in your office. Your team and customers reach it from a browser or phone, it grows when demand rises, and you pay for the capacity you use. As a cloud application development company, we build these applications from the ground up around your own workflows, data and users, rather than bending your business to fit a packaged tool.",
       "Custom cloud application development makes sense when spreadsheets and disconnected tools start slowing you down, when an older on-premise system is expensive to keep alive, or when you want to launch a digital product that has to handle thousands of users without falling over. We work with founders, product teams, operations leaders and IT departments at small and mid-sized companies as well as larger enterprises.",
-      "Our engineers handle the whole job: architecture, backend and frontend development, mobile apps, automated deployment, security and ongoing support. Planning a larger system with complex approvals and integrations? Read about our <eads>enterprise application development</eads> work, see our <work>case studies</work>, or <contact>book a free consultation</contact>."
+      "Our engineers handle the whole job: architecture, backend and frontend development, mobile apps, automated deployment, security and ongoing support, backed by a full-service <sd>software development company</sd>. Planning a larger system with complex approvals and integrations? Read about our <eads>enterprise application development</eads> work, see our <work>case studies</work>, or <contact>book a free consultation</contact>."
     ],
     "highlightsTitle": "What every cloud project includes",
     "highlights": [
@@ -157,8 +165,14 @@
           "Workflow and AI-driven automation"
         ],
         "links": [
-          { "label": "Cloud & DevOps", "href": "/cloud-devops" },
-          { "label": "AI & automation", "href": "/ai-automation" }
+          {
+            "label": "Cloud & DevOps",
+            "href": "/cloud-devops"
+          },
+          {
+            "label": "AI & automation",
+            "href": "/ai-automation"
+          }
         ]
       },
       {
@@ -170,7 +184,8 @@
           "API gateways and rate limiting",
           "Message queues for reliable delivery"
         ],
-        "href": "/api-integration"
+        "href": "/api-integration",
+        "linkLabel": "Explore our API integration services"
       }
     ]
   },
@@ -181,23 +196,53 @@
     "groups": [
       {
         "title": "Cloud Platforms",
-        "items": ["AWS", "Microsoft Azure", "Google Cloud"]
+        "items": [
+          "AWS",
+          "Microsoft Azure",
+          "Google Cloud"
+        ]
       },
       {
         "title": "Containers",
-        "items": ["Docker", "Kubernetes", "Amazon EKS", "Azure AKS", "Google GKE", "Cloud Run"]
+        "items": [
+          "Docker",
+          "Kubernetes",
+          "Amazon EKS",
+          "Azure AKS",
+          "Google GKE",
+          "Cloud Run"
+        ]
       },
       {
         "title": "Serverless",
-        "items": ["AWS Lambda", "Azure Functions", "Cloud Functions", "API Gateway", "Event queues"]
+        "items": [
+          "AWS Lambda",
+          "Azure Functions",
+          "Cloud Functions",
+          "API Gateway",
+          "Event queues"
+        ]
       },
       {
         "title": "CI/CD & IaC",
-        "items": ["GitHub Actions", "GitLab CI", "Azure DevOps", "Terraform", "Helm"]
+        "items": [
+          "GitHub Actions",
+          "GitLab CI",
+          "Azure DevOps",
+          "Terraform",
+          "Helm"
+        ]
       },
       {
         "title": "Databases",
-        "items": ["PostgreSQL", "MySQL", "MongoDB", "DynamoDB", "Redis", "Firestore"]
+        "items": [
+          "PostgreSQL",
+          "MySQL",
+          "MongoDB",
+          "DynamoDB",
+          "Redis",
+          "Firestore"
+        ]
       }
     ]
   },
@@ -432,13 +477,34 @@
   "related": {
     "title": "Explore more",
     "links": [
-      { "label": "Cloud & DevOps", "href": "/cloud-devops" },
-      { "label": "SaaS development", "href": "/saas-development" },
-      { "label": "Enterprise application development", "href": "/enterprise-application-development" },
-      { "label": "Web application development", "href": "/web-application-development" },
-      { "label": "Mobile app development", "href": "/mobile-app-development" },
-      { "label": "API integration", "href": "/api-integration" },
-      { "label": "Case studies", "href": "/case-studies" }
+      {
+        "label": "Cloud & DevOps",
+        "href": "/cloud-devops"
+      },
+      {
+        "label": "SaaS development",
+        "href": "/saas-development"
+      },
+      {
+        "label": "Enterprise application development",
+        "href": "/enterprise-application-development"
+      },
+      {
+        "label": "Web application development",
+        "href": "/web-application-development"
+      },
+      {
+        "label": "Mobile app development",
+        "href": "/mobile-app-development"
+      },
+      {
+        "label": "API integration",
+        "href": "/api-integration"
+      },
+      {
+        "label": "Case studies",
+        "href": "/case-studies"
+      }
     ]
   },
   "cta": {
