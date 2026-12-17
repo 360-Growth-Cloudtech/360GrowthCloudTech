@@ -332,7 +332,18 @@ export default function Home() {
           </h1>
 
           <p className="mx-auto mt-7 max-w-2xl text-base leading-relaxed text-slate-600 sm:text-lg">
-            {t("hero.subtitle")}
+            {t.rich("hero.subtitle", {
+              csd: (chunks) => (
+                <Link href="/custom-software-development" className="font-semibold text-brand-700 underline-offset-4 hover:underline">
+                  {chunks}
+                </Link>
+              ),
+              cloudapp: (chunks) => (
+                <Link href="/cloud-application-development" className="font-semibold text-brand-700 underline-offset-4 hover:underline">
+                  {chunks}
+                </Link>
+              ),
+            })}
           </p>
 
           {/* Inline quote bar */}

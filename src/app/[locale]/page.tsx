@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import Home from "@/views/Home";
 import { buildPageMetadata } from "@/lib/i18n/metadata";
 import { routing, type Locale } from "@/i18n/routing";
-import { FaqJsonLd, ServiceListJsonLd } from "@/lib/seo/json-ld";
+import { FaqJsonLd, OrganizationWebSiteJsonLd, ServiceListJsonLd } from "@/lib/seo/json-ld";
 import { SERVICE_SLUGS, serviceHref } from "@/lib/service-catalog";
 
 type Props = {
@@ -38,6 +38,7 @@ export default async function HomePage({ params }: Props) {
 
   return (
     <>
+      <OrganizationWebSiteJsonLd />
       <FaqJsonLd items={faqs} />
       <ServiceListJsonLd
         locale={locale as Locale}

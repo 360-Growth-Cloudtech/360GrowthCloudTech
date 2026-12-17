@@ -9,13 +9,7 @@ export const SITE_URL =
 export const SITE_NAME = "360CloudTech";
 
 /** Alternate brand names searched by users (e.g. from Google Search Console queries) */
-export const SITE_ALTERNATE_NAMES = [
-  "360 Cloud Tech",
-  "360cloudtech",
-  "360 Cloud Solutions",
-  "Cloud 360",
-  "360CloudTech",
-];
+export const SITE_ALTERNATE_NAMES = ["360 Cloud Tech", "360CloudTech Software"];
 
 export const SITE_DESCRIPTION =
   "360CloudTech is an enterprise custom software development company serving businesses across the USA, UK, and India. We engineer scalable web, mobile, SaaS, and cloud platforms with 100% IP ownership.";
@@ -26,15 +20,15 @@ export const DEFAULT_OG_IMAGE = "/og.png";
 export const THEME_COLOR = "#ea430c";
 
 /**
- * Public profiles for Organization `sameAs`. Empty entries are skipped, so
- * set the env var (or paste the URL) once each profile is live.
+ * Public profiles for Organization `sameAs`. Only configured URLs are used (no guessed
+ * fallbacks), matching the footer; set each env var once the real profile URL is known.
  */
 export const SOCIAL_PROFILES = [
-  process.env.NEXT_PUBLIC_LINKEDIN_URL || "https://www.linkedin.com/company/360cloudtech",
+  process.env.NEXT_PUBLIC_LINKEDIN_URL ?? "",
   process.env.NEXT_PUBLIC_CLUTCH_URL ?? "",
   process.env.NEXT_PUBLIC_GOOGLE_BUSINESS_URL ?? "",
   process.env.NEXT_PUBLIC_TWITTER_HANDLE ? `https://x.com/${process.env.NEXT_PUBLIC_TWITTER_HANDLE}` : "",
-  process.env.NEXT_PUBLIC_GITHUB_URL || "https://github.com/360cloudtech",
+  process.env.NEXT_PUBLIC_GITHUB_URL ?? "",
 ].filter(Boolean);
 
 /** Postal address for Organization schema; configured via environment or fallback. */

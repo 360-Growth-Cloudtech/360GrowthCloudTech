@@ -1,34 +1,14 @@
 {
   "meta": {
-    "title": "Custom Software Development Company",
-    "description": "Award-winning custom software development company. We engineer high-performance web, mobile, SaaS, and enterprise applications with dedicated agile squads.",
-    "keywords": [
-      "custom software development services",
-      "custom software development company",
-      "enterprise application development services",
-      "360 cloud solutions",
-      "custom enterprise software solutions",
-      "custom enterprise application development",
-      "cloud software development case studies",
-      "tailored software development",
-      "custom application development services",
-      "custom enterprise software development",
-      "custom cloud software solutions",
-      "custom healthcare software development",
-      "custom fintech software development",
-      "custom software development cost",
-      "outsource custom software development",
-      "custom mobile application development",
-      "custom saas development",
-      "software development company"
-    ]
+    "title": "360CloudTech | Software & Cloud Development Company",
+    "description": "360CloudTech builds custom software, cloud apps, SaaS and mobile apps for businesses in the USA, UK and India. Get a free project estimate today."
   },
   "hero": {
-    "badge": "Custom Software Development Company",
-    "titlePrefix": "Custom Software Development Services That",
-    "titleHighlight": "Grow Your Business",
+    "badge": "Software & Cloud Development",
+    "titlePrefix": "Software & Cloud Development Company",
+    "titleHighlight": "for Growing Businesses",
     "titleSuffix": "",
-    "subtitle": "Trusted custom software development company for high-growth startups and enterprises across the USA, UK, and India. We engineer web, mobile, SaaS, and cloud platforms with US and UK timezone overlap, agile sprint delivery, and 100% IP ownership.",
+    "subtitle": "From <csd>custom software development</csd> to <cloudapp>cloud application development</cloudapp>, 360CloudTech builds web, mobile and SaaS products for startups and enterprises in the USA, UK and India, with US and UK time-zone overlap, agile sprints and full IP ownership.",
     "checkpoints": [
       "100% IP & Code Ownership",
       "US & UK Timezone Overlap",

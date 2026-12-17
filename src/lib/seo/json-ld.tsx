@@ -24,7 +24,11 @@ const TARGET_SERVICE_AREAS = [
   { "@type": "Country", name: "India", identifier: "IN" },
 ];
 
-export function OrganizationWebSiteJsonLd({ locale }: { locale: Locale }) {
+/**
+ * Organization + WebSite for the homepage only. Inner pages reference the organization
+ * by its @id (with name and url inline) instead of repeating the whole entity.
+ */
+export function OrganizationWebSiteJsonLd() {
   return (
     <JsonLd
       data={{
@@ -34,10 +38,8 @@ export function OrganizationWebSiteJsonLd({ locale }: { locale: Locale }) {
             "@type": "Organization",
             "@id": ORGANIZATION_ID,
             name: SITE_NAME,
-            legalName: SITE_NAME,
             alternateName: SITE_ALTERNATE_NAMES,
             url: SITE_URL,
-            description: SITE_DESCRIPTION,
             logo: {
               "@type": "ImageObject",
               "@id": LOGO_ID,
@@ -46,52 +48,28 @@ export function OrganizationWebSiteJsonLd({ locale }: { locale: Locale }) {
               caption: SITE_NAME,
             },
             image: { "@id": LOGO_ID },
+            description: SITE_DESCRIPTION,
             email: CONTACT_EMAIL,
             telephone: CONTACT_PHONE,
-            areaServed: TARGET_SERVICE_AREAS,
-            knowsAbout: [
-              "Custom software development",
-              "Enterprise application development",
-              "Artificial intelligence",
-              "Machine learning",
-              "SaaS development",
-              "Web development",
-              "Mobile app development",
-              "Cloud computing",
-              "DevOps",
-              "Legacy modernization",
-              "UX/UI design",
-              "Digital marketing",
-            ],
+            contactPoint: {
+              "@type": "ContactPoint",
+              contactType: "sales",
+              email: CONTACT_EMAIL,
+              telephone: CONTACT_PHONE,
+              areaServed: ["US", "GB", "IN"],
+              availableLanguage: AVAILABLE_LANGUAGES,
+            },
+            // Only profiles configured via env vars (see SOCIAL_PROFILES); none are invented.
             ...(SOCIAL_PROFILES.length ? { sameAs: SOCIAL_PROFILES } : {}),
             ...(BUSINESS_ADDRESS
               ? { address: { "@type": "PostalAddress", ...BUSINESS_ADDRESS } }
               : {}),
-            contactPoint: [
-              {
-                "@type": "ContactPoint",
-                telephone: CONTACT_PHONE,
-                email: CONTACT_EMAIL,
-                contactType: "sales",
-                areaServed: TARGET_SERVICE_AREAS,
-                availableLanguage: AVAILABLE_LANGUAGES,
-              },
-              {
-                "@type": "ContactPoint",
-                telephone: CONTACT_PHONE,
-                email: CONTACT_EMAIL,
-                contactType: "customer support",
-                areaServed: TARGET_SERVICE_AREAS,
-                availableLanguage: AVAILABLE_LANGUAGES,
-              },
-            ],
           },
           {
             "@type": "WebSite",
             "@id": WEBSITE_ID,
             name: SITE_NAME,
             url: SITE_URL,
-            description: SITE_DESCRIPTION,
             inLanguage: "en",
             publisher: { "@id": ORGANIZATION_ID },
           },
